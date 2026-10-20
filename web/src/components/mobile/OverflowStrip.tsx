@@ -10,6 +10,11 @@ type OverflowStripProps = {
   items: ReactNode[];
   activeIndex?: number;
   gapClassName?: string;
+  // classes for the expanded "show all" panel
+  panelClassName?: string;
+  // measure the space available in the parent instead of the strip's own
+  // width, so the strip can size to its content (e.g. a bordered pill bar)
+  fitToParent?: boolean;
   showAllLabel: string;
   showLessLabel: string;
 };
@@ -22,6 +27,8 @@ export default function OverflowStrip({
   items,
   activeIndex = 0,
   gapClassName = "gap-2",
+  panelClassName,
+  fitToParent = false,
   showAllLabel,
   showLessLabel,
 }: OverflowStripProps) {
@@ -55,7 +62,18 @@ export default function OverflowStrip({
       const ends = children
         .slice(0, -1)
         .map((el) => el.offsetLeft + el.offsetWidth - start);
-      const available = wrapper.clientWidth;
+      // the wrapper's own border and padding are not space for items
+      const style = getComputedStyle(wrapper);
+      const chrome =
+        wrapper.offsetWidth -
+        wrapper.clientWidth +
+        parseFloat(style.paddingLeft) +
+        parseFloat(style.paddingRight);
+      const outer =
+        fitToParent && wrapper.parentElement
+          ? wrapper.parentElement.clientWidth
+          : wrapper.offsetWidth;
+      const available = outer - chrome;
 
       if (ends[ends.length - 1] <= available) {
         setVisibleCount(null);
@@ -73,9 +91,12 @@ export default function OverflowStrip({
     const observer = new ResizeObserver(compute);
     observer.observe(wrapper);
     observer.observe(measure);
+    if (fitToParent && wrapper.parentElement) {
+      observer.observe(wrapper.parentElement);
+    }
 
     return () => observer.disconnect();
-  }, [items.length, gapClassName]);
+  }, [items.length, gapClassName, fitToParent]);
 
   // a selected item past the cut takes the last visible slot
   const visibleItems =
@@ -138,7 +159,10 @@ export default function OverflowStrip({
         {expanded && (
           <motion.div
             key="overflow-overlay"
-            className="absolute inset-x-0 top-0 z-30 bg-background py-1 shadow-lg"
+            className={cn(
+              "absolute inset-x-0 top-0 z-30 bg-background py-1 shadow-lg",
+              panelClassName,
+            )}
             initial={{ clipPath: "inset(0 100% 0 0)" }}
             animate={{ clipPath: "inset(0 0% 0 0)" }}
             exit={{ clipPath: "inset(0 100% 0 0)" }}

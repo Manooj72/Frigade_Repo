@@ -192,6 +192,69 @@ export function CameraGroupSelector({ className }: CameraGroupSelectorProps) {
     return buttons;
   };
 
+  const desktopButtonClass = (selected: boolean) =>
+    cn(
+      "h-9 shrink-0 gap-2 rounded-lg px-3 text-[13px]",
+      selected
+        ? "bg-selected/30 font-semibold text-selected-text hover:bg-selected/35 focus:bg-selected/30 focus:text-selected-text"
+        : "bg-transparent text-muted-foreground hover:bg-selected/25 hover:text-foreground focus:bg-transparent focus:text-muted-foreground",
+    );
+
+  const desktopGroupButtons = () => {
+    const buttons = [
+      <Button
+        key="default-group"
+        variant="ghost"
+        className={desktopButtonClass(group == "default")}
+        aria-label={t("menu.live.allCameras", { ns: "common" })}
+        size="sm"
+        onClick={() => (group ? setGroup("default", true) : null)}
+      >
+        <MdHome className="size-4 text-selected" />
+        <span>{t("menu.live.allCameras", { ns: "common" })}</span>
+      </Button>,
+      ...groups.map(([name, config]) => (
+        <Button
+          key={name}
+          variant="ghost"
+          className={desktopButtonClass(group == name)}
+          aria-label={t("group.label")}
+          title={name}
+          size="sm"
+          onClick={() => setGroup(name, group != "default")}
+        >
+          <IconRenderer
+            icon={
+              isValidIconName(config.icon)
+                ? LuIcons[config.icon]
+                : LuIcons.LuFolder
+            }
+            className="size-4 text-selected"
+          />
+          <span className="smart-capitalize">{name}</span>
+        </Button>
+      )),
+    ];
+
+    if (isAdmin) {
+      buttons.push(
+        <Button
+          key="edit-groups"
+          variant="ghost"
+          className="size-9 shrink-0 rounded-lg bg-transparent p-0 text-muted-foreground hover:bg-selected/25 hover:text-foreground"
+          aria-label={t("group.editGroups")}
+          title={t("group.editGroups")}
+          size="icon"
+          onClick={() => setAddGroup(true)}
+        >
+          <LuPencil className="size-4 text-selected" />
+        </Button>,
+      );
+    }
+
+    return buttons;
+  };
+
   return (
     <>
       <NewGroupDialog
@@ -204,67 +267,19 @@ export function CameraGroupSelector({ className }: CameraGroupSelectorProps) {
         isAdmin={isAdmin}
       />
       {isDesktop ? (
-        <div
-          className={cn(
-            "flex max-w-full flex-wrap items-center gap-1 rounded-xl border border-border bg-card p-1",
-            className,
-          )}
-        >
-          <Button
-            variant="ghost"
-            className={cn(
-              "h-9 gap-2 rounded-lg px-3 text-[13px]",
-              group == "default"
-                ? "bg-selected/30 font-semibold text-selected-text hover:bg-selected/35 focus:bg-selected/30 focus:text-selected-text"
-                : "bg-transparent text-muted-foreground hover:bg-selected/25 hover:text-foreground focus:bg-transparent focus:text-muted-foreground",
-            )}
-            aria-label={t("menu.live.allCameras", { ns: "common" })}
-            size="sm"
-            onClick={() => (group ? setGroup("default", true) : null)}
-          >
-            <MdHome className="size-4 text-selected" />
-            <span>{t("menu.live.allCameras", { ns: "common" })}</span>
-          </Button>
-          {groups.map(([name, config]) => {
-            return (
-              <Button
-                key={name}
-                variant="ghost"
-                className={cn(
-                  "h-9 gap-2 rounded-lg px-3 text-[13px]",
-                  group == name
-                    ? "bg-selected/30 font-semibold text-selected-text hover:bg-selected/35 focus:bg-selected/30 focus:text-selected-text"
-                    : "bg-transparent text-muted-foreground hover:bg-selected/25 hover:text-foreground focus:bg-transparent focus:text-muted-foreground",
-                )}
-                aria-label={t("group.label")}
-                size="sm"
-                onClick={() => setGroup(name, group != "default")}
-              >
-                <IconRenderer
-                  icon={
-                    isValidIconName(config.icon)
-                      ? LuIcons[config.icon]
-                      : LuIcons.LuFolder
-                  }
-                  className="size-4 text-selected"
-                />
-                <span className="smart-capitalize">{name}</span>
-              </Button>
-            );
-          })}
-
-          {isAdmin && (
-            <Button
-              variant="ghost"
-              className="size-9 rounded-lg bg-transparent p-0 text-muted-foreground hover:bg-selected/25 hover:text-foreground"
-              aria-label={t("group.editGroups")}
-              title={t("group.editGroups")}
-              size="icon"
-              onClick={() => setAddGroup(true)}
-            >
-              <LuPencil className="size-4 text-selected" />
-            </Button>
-          )}
+        // one row that never wraps: groups that don't fit move behind a "…"
+        // button that opens a panel with every group
+        <div className={cn("relative min-w-0 flex-1", className)}>
+          <OverflowStrip
+            className="w-fit max-w-full rounded-xl border border-border bg-card p-1"
+            gapClassName="gap-1"
+            panelClassName="rounded-xl border border-border bg-card p-1"
+            fitToParent
+            items={desktopGroupButtons()}
+            activeIndex={groups.findIndex(([name]) => name == group) + 1}
+            showAllLabel={t("group.showAll")}
+            showLessLabel={t("group.showLess")}
+          />
         </div>
       ) : (
         <OverflowStrip

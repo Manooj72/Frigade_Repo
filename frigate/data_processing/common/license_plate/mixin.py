@@ -38,6 +38,15 @@ logger = logging.getLogger(__name__)
 
 WRITE_DEBUG_IMAGES = False
 
+# plate crops shorter than this are enlarged before OCR (see _process_license_plate)
+SMALL_PLATE_HEIGHT = 100
+SMALL_PLATE_UPSCALE = 3
+
+# object boxes ending within this many px of their detection region edge count as cut off,
+# and the plate search area is extended on that side by this fraction of the box size
+CUT_OFF_BOX_EDGE_MARGIN = 2
+CUT_OFF_BOX_EXTENSION = 0.6
+
 
 class LicensePlateProcessingMixin:
     # Attributes expected from consuming classes (set before super().__init__)
@@ -231,6 +240,19 @@ class LicensePlateProcessingMixin:
             logger.debug("Model runners not loaded")
             return [], [], []
 
+        # Small plate crops (e.g. two-wheeler plates from a wide parking camera) are too
+        # small for the OCR text detector to find any text, so enlarge them first.
+        # Areas are scaled back below so plates from different frames still compare fairly.
+        upscale = 1
+        if image.shape[0] < SMALL_PLATE_HEIGHT:
+            upscale = SMALL_PLATE_UPSCALE
+            image = cv2.resize(
+                image, None, fx=upscale, fy=upscale, interpolation=cv2.INTER_CUBIC
+            )
+            logger.debug(
+                f"{camera}: Enlarged small plate crop {upscale}x for OCR (height < {SMALL_PLATE_HEIGHT}px)"
+            )
+
         boxes = self._detect(image, debug_frame_id)
         if len(boxes) == 0:
             logger.debug(f"{camera}: No boxes found by OCR detector model")
@@ -414,7 +436,7 @@ class LicensePlateProcessingMixin:
             group_areas = [
                 img.shape[0] * img.shape[1] for img in qualifying_plate_images
             ]
-            combined_area = sum(group_areas)
+            combined_area = int(sum(group_areas) / (upscale * upscale))
 
             all_license_plates.append(combined_plate)
             all_confidences.append(flat_confidences)
@@ -1195,6 +1217,78 @@ class LicensePlateProcessingMixin:
 
         return True
 
+    def _extend_cut_off_box(
+        self,
+        camera: str,
+        box: tuple[int, int, int, int],
+        region: tuple[int, int, int, int] | None,
+        frame_shape: tuple[int, ...],
+    ) -> tuple[int, int, int, int]:
+        """Extend an object box on the sides where it was cut off by its detection region.
+
+        The detector only sees the region around the motion, so a box that ends exactly on
+        a region edge (that is not also the frame edge) is usually truncated, e.g. a parked
+        scooter boxed from the handlebar down to the seat with the plate outside the box.
+        """
+        left, top, right, bottom = box
+        if not region:
+            return box
+
+        r_left, r_top, r_right, r_bottom = region
+        frame_h, frame_w = frame_shape[:2]
+        ext_w = int((right - left) * CUT_OFF_BOX_EXTENSION)
+        ext_h = int((bottom - top) * CUT_OFF_BOX_EXTENSION)
+        margin = CUT_OFF_BOX_EDGE_MARGIN
+        extended = []
+
+        if left - r_left <= margin and r_left > 0:
+            left = max(0, left - ext_w)
+            extended.append("left")
+        if r_right - right <= margin and r_right < frame_w:
+            right = min(frame_w, right + ext_w)
+            extended.append("right")
+        if top - r_top <= margin and r_top > 0:
+            top = max(0, top - ext_h)
+            extended.append("top")
+        if r_bottom - bottom <= margin and r_bottom < frame_h:
+            bottom = min(frame_h, bottom + ext_h)
+            extended.append("bottom")
+
+        if extended:
+            logger.debug(
+                f"{camera}: Box {list(box)} touches detection region {list(region)} edge, "
+                f"extended {', '.join(extended)} for plate search: {[left, top, right, bottom]}"
+            )
+
+        return left, top, right, bottom
+
+    def _snap_to_known_plate(self, camera: str, plate: str) -> str | None:
+        """Return the known plate a filtered-out read is within match_distance of.
+
+        Small two-wheeler plates are often read with one wrong character (e.g. V -> 4),
+        which makes them fail the format filter before the known-plate match ever runs.
+        Only plain known plates (not regex entries) are used, and only when exactly one
+        of them is close enough, so an unknown plate is never rewritten.
+        """
+        if not self.lpr_config.known_plates or self.lpr_config.match_distance <= 0:
+            return None
+
+        matches = {
+            known
+            for plates_list in self.lpr_config.known_plates.values()
+            for known in plates_list
+            if re.fullmatch(r"[A-Z0-9]+", known)
+            and Levenshtein.distance(known, plate) <= self.lpr_config.match_distance
+        }
+        if len(matches) != 1:
+            return None
+
+        known = matches.pop()
+        logger.debug(
+            f"{camera}: Snapped plate '{plate}' to known plate '{known}' (match_distance: {self.lpr_config.match_distance})"
+        )
+        return known
+
     def _generate_plate_event(self, camera: str, plate: str, plate_score: float) -> str:
         """Generate a unique ID for a plate event based on camera and text."""
         now = datetime.datetime.now().timestamp()
@@ -1344,7 +1438,9 @@ class LicensePlateProcessingMixin:
                 # apply motion mask
                 rgb[self.config.cameras[camera].motion.rasterized_mask == 0] = [0, 0, 0]  # type: ignore[attr-defined]
 
-                left, top, right, bottom = car_box
+                left, top, right, bottom = self._extend_cut_off_box(
+                    camera, car_box, obj_data.get("region"), rgb.shape
+                )
                 car = rgb[top:bottom, left:right]
 
                 # double the size of the car for better box detection
@@ -1555,7 +1651,10 @@ class LicensePlateProcessingMixin:
                 # the event id doubles as the cluster key, so a plate rejected
                 # after this point would leave an entry that never expires
                 if not self._passes_plate_filters(camera, top_plate):
-                    return
+                    snapped = self._snap_to_known_plate(camera, top_plate)
+                    if snapped is None:
+                        return
+                    top_plate = snapped
 
                 plate_id = self._generate_plate_event(camera, top_plate, avg_confidence)
                 logger.debug(
@@ -1605,7 +1704,10 @@ class LicensePlateProcessingMixin:
         # readings, so noisy variants still contribute to clustering even
         # when they don't pass on their own
         if not self._passes_plate_filters(camera, rep_plate):
-            return
+            snapped = self._snap_to_known_plate(camera, rep_plate)
+            if snapped is None:
+                return
+            rep_plate = snapped
 
         # Update stored rep
         self.detected_license_plates[id].update(

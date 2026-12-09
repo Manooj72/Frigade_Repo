@@ -134,10 +134,16 @@ install -m 644 "$HERE/nginx/frigate_auth.conf" /etc/nginx/frigate_auth.conf
 
 # ------------------------------------------------------------------ folders
 log "Folders, labelmap, ffmpeg links"
-mkdir -p /config/model_cache /media/frigate /labelmap /tmp/cache
+mkdir -p /config/model_cache /media/frigate /labelmap
 cp "$REPO"/docker/main/rootfs/labelmap/*.txt /labelmap/
 chown -R "$APP_USER:" /config
 chown "$APP_USER:" /media/frigate
+# recording cache + Frigate's internal IPC sockets (ipc:///tmp/cache/comms): must belong to the Frigate user
+install -d -o "$APP_USER" -g "$APP_USER" -m 755 /tmp/cache
+chown -R "$APP_USER:" /tmp/cache
+# sqlite-vec (semantic search): Frigate loads it from the Docker image's path /usr/local/lib/vec0
+VEC_SO=$(as_user "$VENV/bin/python" -c "import os, sqlite_vec; print(os.path.join(os.path.dirname(sqlite_vec.__file__), 'vec0.so'))")
+install -m 755 "$VEC_SO" /usr/local/lib/vec0.so
 # Frigate calls /usr/lib/ffmpeg/<version>/bin/ff* (the Docker image's paths) for exports and model training
 for d in /usr/lib/ffmpeg/8.0/bin /usr/lib/ffmpeg/bin; do
   mkdir -p "$d"

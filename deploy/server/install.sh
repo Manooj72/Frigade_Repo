@@ -100,6 +100,12 @@ as_user uv python install 3.11
 # --no-deps: the lock is the laptop's complete frozen environment. Resolving dependencies would pull in
 # the CPU-only "onnxruntime" package, which overwrites onnxruntime-gpu (same module name) -> no CUDA.
 as_user uv pip install --python "$VENV/bin/python" --no-deps -r "$REPO/deploy/requirements.lock"
+# opencv-python-headless and opencv-contrib-python both write the cv2 module. The contrib build has to
+# win (cv2.face is needed by face recognition), so it is reinstalled last - as pip happened to do on the laptop.
+CONTRIB=$(grep -i '^opencv-contrib-python==' "$REPO/deploy/requirements.lock" || true)
+[ -z "$CONTRIB" ] || as_user uv pip install --python "$VENV/bin/python" --no-deps --reinstall "$CONTRIB"
+as_user "$VENV/bin/python" -c "import cv2, sys; sys.exit(not hasattr(cv2.face, 'createFacemarkLBF'))" \
+  || die "OpenCV contrib (cv2.face.createFacemarkLBF) missing - face recognition would fail"
 if [ "$DETECTOR" = gpu ]; then
   as_user "$VENV/bin/python" -c "import onnxruntime as o, sys; p = o.get_available_providers(); print('onnxruntime providers:', p); sys.exit('CUDAExecutionProvider' not in p)" \
     || die "onnxruntime has no CUDA provider - GPU detection would not work"

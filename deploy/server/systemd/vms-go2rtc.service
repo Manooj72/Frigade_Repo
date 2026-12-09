@@ -5,7 +5,12 @@ Wants=network-online.target
 
 [Service]
 User={{USER}}
+# log for the UI's Logs > Go2rtc tab (in RAM; emptied at every start). "+" = run as root.
+ExecStartPre=+/usr/bin/systemd-tmpfiles --create /etc/tmpfiles.d/frigate-logs.conf
+ExecStartPre=+/usr/bin/truncate -s 0 /dev/shm/logs/go2rtc/current
 ExecStart=/opt/go2rtc/go2rtc -config /opt/go2rtc/go2rtc.yaml
+StandardOutput=append:/dev/shm/logs/go2rtc/current
+StandardError=append:/dev/shm/logs/go2rtc/current
 Restart=always
 RestartSec=5
 

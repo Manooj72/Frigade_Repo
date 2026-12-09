@@ -156,6 +156,12 @@ for d in /usr/lib/ffmpeg/8.0/bin /usr/lib/ffmpeg/bin; do
   ln -sf /usr/bin/ffmpeg "$d/ffmpeg"
   ln -sf /usr/bin/ffprobe "$d/ffprobe"
 done
+# Frigate reads its images (birdseye logo, camera-error.jpg) from the Docker install dir /opt/frigate
+if [ -L /opt/frigate ] || [ ! -e /opt/frigate ]; then
+  ln -sfn "$REPO" /opt/frigate
+else
+  echo "WARNING: /opt/frigate exists and is not a link - Frigate's logo and camera-error images will be missing"
+fi
 
 # ------------------------------------------------------------------ mosquitto
 log "Mosquitto (127.0.0.1 only, login required)"
@@ -248,11 +254,11 @@ IP=$(hostname -I | awk '{print $1}')
 cat <<EOF
 
 MindZen VMS installed ($DETECTOR detection).
-  UI:        http://$IP:5000
+  UI:        http://$IP:8971   (login required; port 5000 is only open on the server itself)
              first login: user "admin", password printed once in the log above
              (not there? journalctl -u frigate | grep -i password)
   Logs:      journalctl -u frigate -f      |  UI > Settings > Logs
   Restart:   sudo systemctl restart frigate
   Config:    /config/config.yml            (NVR login: deploy/server/server.env, then FORCE_CONFIG=1 sudo bash deploy/server/install.sh)
-  Firewall:  if ufw is on: sudo ufw allow from <your-ip> to any port 5000 proto tcp
+  Firewall:  if ufw is on: sudo ufw allow from <your-ip> to any port 8971 proto tcp
 EOF

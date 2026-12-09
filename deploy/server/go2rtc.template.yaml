@@ -8,9 +8,22 @@ rtsp:
 webrtc:
   listen: "127.0.0.1:8555"
 log:
+  # plain text: the service writes it to /dev/shm/logs/go2rtc/current for the UI's Logs > Go2rtc tab
+  format: text
   level: info
+# The CP Plus cameras send H.265, which Chrome/Firefox on Linux cannot play in the live view.
+# The second source is an H.264 copy that go2rtc only starts when a browser needs it;
+# "#hardware" picks the GPU (NVDEC + NVENC on NVIDIA, VAAPI on Intel) or falls back to the CPU.
 streams:
-  cpplus_cam1: '{{NVR}}/cam/realmonitor?channel=1&subtype=0'
-  cpplus_cam2: '{{NVR}}/cam/realmonitor?channel=2&subtype=0'
-  cpplus_cam3: '{{NVR}}/cam/realmonitor?channel=3&subtype=0'
-  cpplus_cam4: '{{NVR}}/cam/realmonitor?channel=4&subtype=0'
+  cpplus_cam1:
+    - '{{NVR}}/cam/realmonitor?channel=1&subtype=0'
+    - 'ffmpeg:cpplus_cam1#video=h264#hardware'
+  cpplus_cam2:
+    - '{{NVR}}/cam/realmonitor?channel=2&subtype=0'
+    - 'ffmpeg:cpplus_cam2#video=h264#hardware'
+  cpplus_cam3:
+    - '{{NVR}}/cam/realmonitor?channel=3&subtype=0'
+    - 'ffmpeg:cpplus_cam3#video=h264#hardware'
+  cpplus_cam4:
+    - '{{NVR}}/cam/realmonitor?channel=4&subtype=0'
+    - 'ffmpeg:cpplus_cam4#video=h264#hardware'

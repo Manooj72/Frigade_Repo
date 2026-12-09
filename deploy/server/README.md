@@ -35,7 +35,9 @@ nano deploy/server/server.env           # NVR host, user, password (in single qu
 sudo bash deploy/server/install.sh
 ```
 
-Open `http://<server-ip>:5000` and log in as `admin` with the password the installer prints from the log.
+Open `http://<server-ip>:8971` and log in as `admin` with the password the installer prints from the log.
+Port 5000 is Frigate's internal port, which lets every request in as admin without a login, so it only
+listens on 127.0.0.1 (for local tools such as the door bridge). Never open 5000 to the network.
 
 ## Update after a `git pull`
 
@@ -52,8 +54,8 @@ nginx and the exported model. `FORCE_CONFIG=1 sudo bash deploy/server/install.sh
 | Service | What |
 |---|---|
 | `frigate` | backend (`deploy/server/run-frigate.sh`, venv `~/frigate-venv`), API on 127.0.0.1:5001 |
-| `frigate-nginx` | UI + API with login on port 5000 (`/usr/local/nginx/conf/frigate.conf`) |
-| `vms-go2rtc` | live view restream, 127.0.0.1 only (`/opt/go2rtc/go2rtc.yaml`) |
+| `frigate-nginx` | UI + API with login on port 8971; no-login port 5000 on 127.0.0.1 only (`/usr/local/nginx/conf/frigate.conf`) |
+| `vms-go2rtc` | live view restream, 127.0.0.1 only (`/opt/go2rtc/go2rtc.yaml`); adds an H.264 copy of the H.265 cameras for Linux browsers; log in `/dev/shm/logs/go2rtc/current` |
 | `mosquitto` | MQTT, 127.0.0.1 only, user `frigate` |
 
 Logs: `journalctl -u frigate -f` or UI > Settings > Logs.

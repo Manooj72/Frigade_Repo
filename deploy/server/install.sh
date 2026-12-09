@@ -76,13 +76,18 @@ log "System packages"
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -q
 apt-get install -y -q git curl ca-certificates build-essential ffmpeg sqlite3 gawk \
-  mosquitto mosquitto-clients openssl python3 rsync pciutils nodejs npm
+  mosquitto mosquitto-clients openssl python3 rsync pciutils
+# Node.js >= 20 with npm for the web UI build. Ubuntu's own "npm" package clashes with NodeSource's
+# nodejs (which brings npm itself), so apt's nodejs/npm are never mixed in here.
 node_major() { node -v 2>/dev/null | sed -E 's/^v([0-9]+).*/\1/' || true; }
-if [ "$(node_major)" -lt 20 ] 2>/dev/null || [ -z "$(node_major)" ]; then
-  echo "Node.js $(node -v 2>/dev/null || echo missing) is too old for the web UI - installing Node.js 20 from NodeSource"
+if [ "$(node_major)" -ge 20 ] 2>/dev/null && command -v npm >/dev/null; then
+  echo "Node.js $(node -v) already installed"
+else
+  echo "Node.js $(node -v 2>/dev/null || echo missing) - installing Node.js 20 from NodeSource"
   apt-get remove -y -q npm >/dev/null 2>&1 || true
   curl -fsSL https://deb.nodesource.com/setup_20.x | bash -
   apt-get install -y -q nodejs
+  command -v npm >/dev/null || die "npm missing after installing Node.js 20"
 fi
 echo "ffmpeg: $(ffmpeg -hide_banner -version | head -1)"
 echo "node:   $(node -v)"

@@ -1,0 +1,19 @@
+[Unit]
+Description=MindZen VMS (Frigate backend)
+After=network-online.target mosquitto.service frigate-nginx.service vms-go2rtc.service
+Wants=network-online.target mosquitto.service frigate-nginx.service vms-go2rtc.service
+
+[Service]
+User={{USER}}
+SupplementaryGroups=video render
+Environment=FRIGATE_VENV={{HOME}}/frigate-venv
+WorkingDirectory={{REPO}}
+ExecStart=/bin/bash {{REPO}}/deploy/server/run-frigate.sh
+# always: the UI's "Restart" button just exits the process, systemd brings it back
+Restart=always
+RestartSec=5
+TimeoutStopSec=60
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target

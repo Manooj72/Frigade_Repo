@@ -1,0 +1,16 @@
+# go2rtc restream for live view - rendered into /opt/go2rtc/go2rtc.yaml by deploy/server/install.sh.
+# Holds the NVR password once rendered - keep the rendered file private (mode 600).
+api:
+  listen: "127.0.0.1:1984"
+  origin: "*"
+rtsp:
+  listen: "127.0.0.1:8554"
+webrtc:
+  listen: "127.0.0.1:8555"
+log:
+  level: info
+streams:
+  cpplus_cam1: '{{NVR}}/cam/realmonitor?channel=1&subtype=0'
+  cpplus_cam2: '{{NVR}}/cam/realmonitor?channel=2&subtype=0'
+  cpplus_cam3: '{{NVR}}/cam/realmonitor?channel=3&subtype=0'
+  cpplus_cam4: '{{NVR}}/cam/realmonitor?channel=4&subtype=0'

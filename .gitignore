@@ -41,3 +41,6 @@ testing-scripts/genai-review-examples/*
 /pyvenv.cfg
 /frigate-env/
 /frigate_env/
+
+# server install: NVR login, never commit
+deploy/server/server.env

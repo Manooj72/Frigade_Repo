@@ -1,16 +1,16 @@
 {
   "documentTitle": {
-    "cameras": "Статыстыка камер - Frigate",
-    "storage": "Статыстыка сховішча - Frigate",
-    "general": "Агульная статыстыка - Frigate",
-    "enrichments": "Статыстыка ўзбагачэнняў - Frigate",
+    "cameras": "Статыстыка камер - MindZen VMS",
+    "storage": "Статыстыка сховішча - MindZen VMS",
+    "general": "Агульная статыстыка - MindZen VMS",
+    "enrichments": "Статыстыка ўзбагачэнняў - MindZen VMS",
     "logs": {
-      "frigate": "Журналы Frigate - Frigate",
-      "go2rtc": "Журналы go2rtc - Frigate",
-      "nginx": "Журналы Nginx - Frigate",
-      "websocket": "Журналы паведамленняў - Frigate"
+      "frigate": "Журналы MindZen VMS - MindZen VMS",
+      "go2rtc": "Журналы go2rtc - MindZen VMS",
+      "nginx": "Журналы Nginx - MindZen VMS",
+      "websocket": "Журналы паведамленняў - MindZen VMS"
     },
-    "health": "Стан - Frigate"
+    "health": "Стан - MindZen VMS"
   },
   "title": "Сістэма",
   "metrics": "Сістэмныя метрыкі",
@@ -128,7 +128,7 @@
     "overview": "Агляд",
     "recordings": {
       "title": "Запісы",
-      "tips": "Гэта значэнне паказвае агульны аб'ём сховішча, заняты запісамі ў базе даных Frigate. Frigate не адсочвае месца, занятае ўсімі файламі на дыску.",
+      "tips": "Гэта значэнне паказвае агульны аб'ём сховішча, заняты запісамі ў базе даных MindZen VMS. MindZen VMS не адсочвае месца, занятае ўсімі файламі на дыску.",
       "earliestRecording": "Самы ранні даступны запіс:"
     },
     "shm": {
@@ -148,7 +148,7 @@
       "bandwidth": "Паласа прапускання",
       "unused": {
         "title": "Нявыкарыстана",
-        "tips": "Гэта значэнне можа недакладна адлюстроўваць вольнае месца, даступнае Frigate, калі на дыску ёсць іншыя файлы акрамя запісаў Frigate. Frigate не адсочвае месца па-за сваімі запісамі."
+        "tips": "Гэта значэнне можа недакладна адлюстроўваць вольнае месца, даступнае MindZen VMS, калі на дыску ёсць іншыя файлы акрамя запісаў MindZen VMS. MindZen VMS не адсочвае месца па-за сваімі запісамі."
       },
       "subStream": {
         "information": "Звесткі пра сховішча дадатковай плыні",
@@ -278,7 +278,7 @@
     "title": "Стан",
     "notices": {
       "title": "Заўвагі",
-      "empty": "Ваша ўсталёўка Frigate у парадку",
+      "empty": "Ваша ўсталёўка MindZen VMS у парадку",
       "openSettings": "Адкрыць налады",
       "openLink": "Адкрыць спасылку",
       "noMatches": "Няма заўваг, якія адпавядаюць фільтру",
@@ -297,7 +297,7 @@
         "shm_too_low": "Выдзеленую памяць /dev/shm ({{total}} МБ) трэба павялічыць прынамсі да {{min}} МБ",
         "failed_login_one": "Няўдалая спроба ўваходу для {{user}}",
         "failed_login_other": "Няўдалыя спробы ўваходу для {{user}}",
-        "update_available": "Даступная Frigate {{version}}"
+        "update_available": "Даступная MindZen VMS {{version}}"
       },
       "streamPrefix": "Плынь {{index}}: {{message}}",
       "streamPrefixRestream": "Плынь {{index}} (праз go2rtc): {{message}}",
@@ -321,7 +321,7 @@
       "nothingConfigured": "Нічога не наладжана",
       "allCameras": "Усе камеры",
       "probeUnavailable": "Выяўленне абсталявання недаступнае",
-      "justStarted": "Frigate толькі што запусціўся",
+      "justStarted": "MindZen VMS толькі што запусціўся",
       "deviceNotFound": "{{devices}} не знойдзена ў гэтай сістэме",
       "detectorNotRunning": "Працэс дэтэктара не запушчаны",
       "inferenceVerySlow": "Вывядзенне вельмі павольнае ({{speed}} мс)",

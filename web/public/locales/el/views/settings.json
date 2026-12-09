@@ -1,16 +1,16 @@
 {
   "documentTitle": {
-    "default": "Ρυθμίσεις - Frigate",
-    "authentication": "Ρυθμίσεις ελέγχου ταυτοποίησης - Frigate",
-    "enrichments": "Ρυθμίσεις εμπλουτισμού - Frigate",
-    "masksAndZones": "Ρυθμίσεις Μασκών και Ζωνών - Frigate",
-    "motionTuner": "Ρύθμιση Κίνησης - Frigate",
-    "object": "Επίλυση σφαλμάτων - Frigate",
-    "general": "Ρυθμίσεις UI - Frigate",
-    "frigatePlus": "Ρυθμίσεις Frigate+ - Frigate",
+    "default": "Ρυθμίσεις - MindZen VMS",
+    "authentication": "Ρυθμίσεις ελέγχου ταυτοποίησης - MindZen VMS",
+    "enrichments": "Ρυθμίσεις εμπλουτισμού - MindZen VMS",
+    "masksAndZones": "Ρυθμίσεις Μασκών και Ζωνών - MindZen VMS",
+    "motionTuner": "Ρύθμιση Κίνησης - MindZen VMS",
+    "object": "Επίλυση σφαλμάτων - MindZen VMS",
+    "general": "Ρυθμίσεις UI - MindZen VMS",
+    "frigatePlus": "Ρυθμίσεις MindZen VMS+ - MindZen VMS",
     "notifications": "Ρυθμίσεις Ειδοποιήσεων",
-    "cameraManagement": "Διαχείριση καμερών - Frigate",
-    "cameraReview": "Ρυθμίσεις αξιολόγησης κάμερας - Frigate"
+    "cameraManagement": "Διαχείριση καμερών - MindZen VMS",
+    "cameraReview": "Ρυθμίσεις αξιολόγησης κάμερας - MindZen VMS"
   },
   "masksAndZones": {
     "zones": {

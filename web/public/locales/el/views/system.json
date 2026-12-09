@@ -1,13 +1,13 @@
 {
   "documentTitle": {
-    "cameras": "Στατιστικά Καμερών - Frigate",
-    "storage": "Στατιστικά αποθήκευσης - Frigate",
-    "general": "Γενικά στατιστικά - Frigate",
-    "enrichments": "Στατιστικά Εμπλουτισμού - Frigate",
+    "cameras": "Στατιστικά Καμερών - MindZen VMS",
+    "storage": "Στατιστικά αποθήκευσης - MindZen VMS",
+    "general": "Γενικά στατιστικά - MindZen VMS",
+    "enrichments": "Στατιστικά Εμπλουτισμού - MindZen VMS",
     "logs": {
-      "frigate": "Frigate αρχέιο καταγραφών - Frigate",
-      "go2rtc": "Αρχείο καταγραφής Go2RTC - Frigate",
-      "nginx": "Αρχείο καταγραφών Nginx - Frigate"
+      "frigate": "MindZen VMS αρχέιο καταγραφών - MindZen VMS",
+      "go2rtc": "Αρχείο καταγραφής Go2RTC - MindZen VMS",
+      "nginx": "Αρχείο καταγραφών Nginx - MindZen VMS"
     }
   },
   "title": "Σύστημα",

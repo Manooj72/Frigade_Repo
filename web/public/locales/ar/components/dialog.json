@@ -7,12 +7,12 @@
       "content": "العد التنازلي",
       "button": "فرض إعادة التحميل الآن"
     },
-    "description": "هذا سيؤدي لإيقاف Frigate مؤقتا أثناء إعادة تشغيلها"
+    "description": "هذا سيؤدي لإيقاف MindZen VMS مؤقتا أثناء إعادة تشغيلها"
   },
   "explore": {
     "plus": {
       "submitToPlus": {
-        "label": "التقديم إلى Frigate+",
+        "label": "التقديم إلى MindZen VMS+",
         "desc": "الكائنات الموجودة في الأماكن التي تريد تجنبها ليست ضمن النتائج الإيجابية الخاطئة. إرسالها كنتائج إيجابية خاطئة سيؤدي إلى إرباك النموذج."
       },
       "review": {
@@ -20,7 +20,7 @@
           "submitted": "تم تقديمه"
         },
         "question": {
-          "label": "تأكد من صحة هذه التسمية لـ Frigate Plus",
+          "label": "تأكد من صحة هذه التسمية لـ MindZen VMS Plus",
           "ask_a": "هل هذا الكائن هو <code>{{label}}</code>؟",
           "ask_an": "هل هذا الكائن هو <code>{{label}}</code>؟",
           "ask_full": "هل هذا الكائن هو <code>{{untranslatedLabel}}</code> ({{translatedLabel}})?"

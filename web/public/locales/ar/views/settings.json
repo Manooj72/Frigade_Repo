@@ -3,11 +3,11 @@
     "default": "الإعدادات - فرايجيت",
     "authentication": "إعدادات المصادقة - فرايجيت",
     "enrichments": "إحصاء الاعدادات",
-    "masksAndZones": "القناع ومحرر المنطقة - Frigate",
+    "masksAndZones": "القناع ومحرر المنطقة - MindZen VMS",
     "motionTuner": "مضبط الحركة - Firgate",
-    "object": "تصحيح الأخطاء - Frigate",
-    "general": "الإعدادات العامة - Frigate",
-    "notifications": "إعدادات الإشعارات - Frigate"
+    "object": "تصحيح الأخطاء - MindZen VMS",
+    "general": "الإعدادات العامة - MindZen VMS",
+    "notifications": "إعدادات الإشعارات - MindZen VMS"
   },
   "menu": {
     "ui": "واجهة المستخدم",

@@ -1,10 +1,10 @@
 {
   "documentTitle": {
-    "default": "Preferencias - Frigate",
-    "authentication": "Configuracións de Autenticación - Frigate",
-    "general": "Configuracións UI - Frigate",
-    "notifications": "Configuración de Notificacións - Frigate",
-    "enrichments": "Configuración complementarias - Frigate",
-    "masksAndZones": "Editor de máscaras e zonas - Frigate"
+    "default": "Preferencias - MindZen VMS",
+    "authentication": "Configuracións de Autenticación - MindZen VMS",
+    "general": "Configuracións UI - MindZen VMS",
+    "notifications": "Configuración de Notificacións - MindZen VMS",
+    "enrichments": "Configuración complementarias - MindZen VMS",
+    "masksAndZones": "Editor de máscaras e zonas - MindZen VMS"
   }
 }

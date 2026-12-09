@@ -22,16 +22,16 @@
   },
   "toast": {
     "success": {
-      "submittedFrigatePlus": "הפריים נשלח בהצלחה ל-Frigate+"
+      "submittedFrigatePlus": "הפריים נשלח בהצלחה ל-MindZen VMS+"
     },
     "error": {
-      "submitFrigatePlusFailed": "שליחת הפריים ל-Frigate+ נכשלה"
+      "submitFrigatePlusFailed": "שליחת הפריים ל-MindZen VMS+ נכשלה"
     }
   },
   "noPreviewFound": "לא נמצאה תצוגה מקדימה",
   "noPreviewFoundFor": "לא נמצאה תצוגה מקדימה עבור {{cameraName}}",
   "submitFrigatePlus": {
-    "title": "לשלוח את הפריים הזה ל-Frigate+?",
+    "title": "לשלוח את הפריים הזה ל-MindZen VMS+?",
     "submit": "אישור"
   },
   "livePlayerRequiredIOSVersion": "נדרשת iOS 17.1 ומעלה עבור סוג השידור החי הזה.",

@@ -3,7 +3,7 @@
   "noPreviewFound": "Peržiūrų nerasta",
   "noPreviewFoundFor": "Peržiūrų nerasta {{cameraName}}",
   "submitFrigatePlus": {
-    "title": "Pateikti šį kadrą į Frigate+?",
+    "title": "Pateikti šį kadrą į MindZen VMS+?",
     "submit": "Pateikti",
     "previewError": "Nepavyko užkrauti momentinės nuotraukos peržiūros. Irašas gali būti nepasikiamas šiuo momentu."
   },
@@ -34,10 +34,10 @@
   },
   "toast": {
     "success": {
-      "submittedFrigatePlus": "Kadras sėkmingai pateiktas į Frigate+"
+      "submittedFrigatePlus": "Kadras sėkmingai pateiktas į MindZen VMS+"
     },
     "error": {
-      "submitFrigatePlusFailed": "Nepavyko pateikti kadro į Frigate+"
+      "submitFrigatePlusFailed": "Nepavyko pateikti kadro į MindZen VMS+"
     }
   },
   "cameraOff": "Kamera yra išjungta"

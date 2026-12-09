@@ -3,7 +3,7 @@
   "noRecordingsFoundForThisTime": "Inga inspelningar hittades vid den här tidpunkten",
   "noPreviewFoundFor": "Ingen förhandsvisning hittad för {{cameraName}}",
   "submitFrigatePlus": {
-    "title": "Skicka denna bild till Frigate+?",
+    "title": "Skicka denna bild till MindZen VMS+?",
     "submit": "Skicka",
     "previewError": "Det gick inte att ladda förhandsgranskningen av ögonblicksbilden. Inspelningen är kanske inte tillgänglig just nu."
   },
@@ -34,10 +34,10 @@
   },
   "toast": {
     "error": {
-      "submitFrigatePlusFailed": "Det gick inte att skicka bildrutan till Frigate+"
+      "submitFrigatePlusFailed": "Det gick inte att skicka bildrutan till MindZen VMS+"
     },
     "success": {
-      "submittedFrigatePlus": "Bildrutan har skickats till Frigate+"
+      "submittedFrigatePlus": "Bildrutan har skickats till MindZen VMS+"
     }
   },
   "cameraOff": "Kameran är avstängd"

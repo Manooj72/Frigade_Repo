@@ -15,7 +15,7 @@ function LoginPage() {
         <div className="flex size-full items-center justify-center overflow-y-auto bg-background p-6">
           <div className="flex w-full max-w-[400px] flex-col gap-[18px] rounded-lg border border-border bg-card p-9 text-card-foreground">
             <div className="mb-2 flex items-center gap-3">
-              <Logo className="size-11 text-selected" />
+              <Logo className="h-14 w-auto" />
             </div>
             <UserAuthForm />
           </div>

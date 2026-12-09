@@ -3,7 +3,7 @@
   "noPreviewFound": "Priekšskatījums nav atrasts",
   "noPreviewFoundFor": "{{cameraName}} nav atrasts priekšskatījums",
   "submitFrigatePlus": {
-    "title": "Nosūtīt šo kadru uz Frigate+?",
+    "title": "Nosūtīt šo kadru uz MindZen VMS+?",
     "submit": "Iesniegt",
     "previewError": "Nevar ielādēt atēla priekškatījumu. Ieraksts var nebūt pieejams, šōbrīd."
   },
@@ -34,10 +34,10 @@
   },
   "toast": {
     "success": {
-      "submittedFrigatePlus": "Kadrs veiksmīgi iesniegts pakalpojumam Frigate+"
+      "submittedFrigatePlus": "Kadrs veiksmīgi iesniegts pakalpojumam MindZen VMS+"
     },
     "error": {
-      "submitFrigatePlusFailed": "Neizdevās iesniegt kadru Frigate+"
+      "submitFrigatePlusFailed": "Neizdevās iesniegt kadru MindZen VMS+"
     }
   },
   "cameraOff": "Kamera ir izslēgta"

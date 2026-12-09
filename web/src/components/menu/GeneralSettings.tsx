@@ -1,9 +1,9 @@
 import {
   LuActivity,
-  LuGithub,
+  // LuGithub, - Help menu hidden (MindZen VMS branding)
   LuLanguages,
   LuLayers,
-  LuLifeBuoy,
+  // LuLifeBuoy, - Help menu hidden (MindZen VMS branding)
   LuList,
   LuLogOut,
   LuMessageSquare,
@@ -77,7 +77,7 @@ import { Badge } from "@/components/ui/badge";
 import { useTranslation } from "react-i18next";
 import { supportedLanguageKeys } from "@/lib/const";
 
-import { useDocDomain } from "@/hooks/use-doc-domain";
+// import { useDocDomain } from "@/hooks/use-doc-domain"; - Help menu hidden (MindZen VMS branding)
 import { MdCategory } from "react-icons/md";
 
 type GeneralSettingsProps = {
@@ -92,7 +92,7 @@ export default function GeneralSettings({
   showLabel,
 }: GeneralSettingsProps) {
   const { t } = useTranslation(["common", "views/settings"]);
-  const { getLocaleDocUrl } = useDocDomain();
+  // const { getLocaleDocUrl } = useDocDomain(); - Help menu hidden (MindZen VMS branding)
   const { data: profile } = useSWR("profile");
   const { data: config } = useSWR<FrigateConfig>("config");
   const { data: profilesData, mutate: updateProfiles } =
@@ -749,6 +749,7 @@ export default function GeneralSettings({
                 </SubItemContent>
               </Portal>
             </SubItem>
+            {/* Help section (Documentation + GitHub links) hidden for MindZen VMS branding.
             <DropdownMenuLabel className={isDesktop ? "mt-3" : "mt-1"}>
               {t("menu.help")}
             </DropdownMenuLabel>
@@ -764,20 +765,18 @@ export default function GeneralSettings({
                 <span>{t("menu.documentation.title")}</span>
               </MenuItem>
             </a>
-            <a
-              href="https://github.com/blakeblackshear/frigate"
-              target="_blank"
-            >
+            <a href="https://github.com/blakeblackshear/frigate" target="_blank">
               <MenuItem
                 className={
                   isDesktop ? "cursor-pointer" : "flex items-center p-2 text-sm"
                 }
-                aria-label="Frigate Github"
+                aria-label="GitHub"
               >
                 <LuGithub className="mr-2 size-4" />
                 <span>GitHub</span>
               </MenuItem>
             </a>
+            */}
             {isAdmin && (
               <>
                 <DropdownMenuSeparator

@@ -1,14 +1,14 @@
 {
   "documentTitle": {
-    "cameras": "Kamera Statistik - Frigate",
-    "storage": "Lagrings Statistik - Frigate",
+    "cameras": "Kamera Statistik - MindZen VMS",
+    "storage": "Lagrings Statistik - MindZen VMS",
     "logs": {
-      "frigate": "Frigate Logs - Frigate",
-      "go2rtc": "Go2RTC Logs - Frigate",
-      "nginx": "Nginx Logs - Frigate"
+      "frigate": "MindZen VMS Logs - MindZen VMS",
+      "go2rtc": "Go2RTC Logs - MindZen VMS",
+      "nginx": "Nginx Logs - MindZen VMS"
     },
-    "general": "Generelle statistikker - Frigate",
-    "enrichments": "Beredningsstatistikker - Frigate"
+    "general": "Generelle statistikker - MindZen VMS",
+    "enrichments": "Beredningsstatistikker - MindZen VMS"
   },
   "title": "System",
   "logs": {
@@ -76,7 +76,7 @@
     "overview": "Overblik",
     "recordings": {
       "title": "Optagelser",
-      "tips": "Denne værdi repræsenterer den samlede lagerplads, der bruges af optagelserne i Frigates database. Frigate sporer ikke lagerpladsforbruget for alle filer på din disk.",
+      "tips": "Denne værdi repræsenterer den samlede lagerplads, der bruges af optagelserne i MindZen VMSs database. MindZen VMS sporer ikke lagerpladsforbruget for alle filer på din disk.",
       "earliestRecording": "Tidligste optagelse til rådighed:"
     },
     "shm": {
@@ -92,7 +92,7 @@
       "bandwidth": "Båndbredde",
       "unused": {
         "title": "Ubrugt",
-        "tips": "Denne værdi repræsenterer muligvis ikke nøjagtigt den ledige plads, der er tilgængelig for Frigate, hvis du har andre filer gemt på dit drev ud over Frigates optagelser. Frigate sporer ikke lagerforbrug ud over sine optagelser."
+        "tips": "Denne værdi repræsenterer muligvis ikke nøjagtigt den ledige plads, der er tilgængelig for MindZen VMS, hvis du har andre filer gemt på dit drev ud over MindZen VMSs optagelser. MindZen VMS sporer ikke lagerforbrug ud over sine optagelser."
       }
     }
   },

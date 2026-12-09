@@ -1,19 +1,19 @@
 {
   "restart": {
-    "title": "Jste si jistí, že chcete restartovat Frigate?",
+    "title": "Jste si jistí, že chcete restartovat MindZen VMS?",
     "button": "Restartovat",
     "restarting": {
-      "title": "Frigate restartuje",
+      "title": "MindZen VMS restartuje",
       "content": "Tato stránka bude obnovena za {{countdown}} sekund.",
       "button": "Vynutit opětovné načtení"
     },
-    "description": "Frigate bude během restartu krátce nedostupný."
+    "description": "MindZen VMS bude během restartu krátce nedostupný."
   },
   "explore": {
     "plus": {
       "review": {
         "question": {
-          "label": "Potvrďte tento štítek pro Frigate Plus",
+          "label": "Potvrďte tento štítek pro MindZen VMS Plus",
           "ask_a": "Je tento objekt <code>{{label}}</code>?",
           "ask_an": "Tento objekt je <code>{{label}}</code>?",
           "ask_full": "Je tento objekt <code>{{untranslatedLabel}}</code> ({{translatedLabel}})?"
@@ -22,11 +22,11 @@
           "submitted": "Odesláno"
         },
         "toast": {
-          "error": "Odeslání do Frigate+ se nezdařilo. Zkontrolujte své síťové připojení a zkuste to znovu."
+          "error": "Odeslání do MindZen VMS+ se nezdařilo. Zkontrolujte své síťové připojení a zkuste to znovu."
         }
       },
       "submitToPlus": {
-        "label": "Odeslat do Frigate+",
+        "label": "Odeslat do MindZen VMS+",
         "desc": "Objekty na místech, kterým se chcete vyhnout, nejsou falešné poplachy. Označení takových objektů jako falešných pozitiv může model zmást."
       }
     },

@@ -1,11 +1,11 @@
 {
   "documentTitle": {
-    "cameras": "Estatísticas de cámaras - Frigate",
-    "storage": "Estatísticas de Almacenamento - Frigate",
-    "general": "Estatísticas Xerais - Frigate",
-    "enrichments": "Estatísticas complementarias - Frigate",
+    "cameras": "Estatísticas de cámaras - MindZen VMS",
+    "storage": "Estatísticas de Almacenamento - MindZen VMS",
+    "general": "Estatísticas Xerais - MindZen VMS",
+    "enrichments": "Estatísticas complementarias - MindZen VMS",
     "logs": {
-      "frigate": "Rexistros de Frigate - Frigate"
+      "frigate": "Rexistros de MindZen VMS - MindZen VMS"
     }
   },
   "title": "Sistema",

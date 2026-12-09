@@ -1,14 +1,14 @@
 {
   "documentTitle": {
-    "cameras": "Statystyki kamer - Frigate",
-    "storage": "Statystyki Magazynowania - Frigate",
-    "general": "Statystyki Ogólne - Frigate",
-    "enrichments": "Statystyki Wzbogacania - Frigate",
+    "cameras": "Statystyki kamer - MindZen VMS",
+    "storage": "Statystyki Magazynowania - MindZen VMS",
+    "general": "Statystyki Ogólne - MindZen VMS",
+    "enrichments": "Statystyki Wzbogacania - MindZen VMS",
     "logs": {
-      "frigate": "Logi Frigate - Frigate",
-      "go2rtc": "Logi Go2RTC - Frigate",
-      "nginx": "Logi Nginx - Frigate",
-      "websocket": "Logi komunikatów - Frigate"
+      "frigate": "Logi MindZen VMS - MindZen VMS",
+      "go2rtc": "Logi Go2RTC - MindZen VMS",
+      "nginx": "Logi Nginx - MindZen VMS",
+      "websocket": "Logi komunikatów - MindZen VMS"
     }
   },
   "general": {
@@ -148,7 +148,7 @@
     "cameraStorage": {
       "unused": {
         "title": "Niewykorzystane",
-        "tips": "Ta wartość może niedokładnie przedstawiać wolne miejsce dostępne dla Frigate, jeśli masz inne pliki przechowywane na dysku poza nagraniami Frigate. Frigate nie śledzi wykorzystania magazynu poza swoimi nagraniami."
+        "tips": "Ta wartość może niedokładnie przedstawiać wolne miejsce dostępne dla MindZen VMS, jeśli masz inne pliki przechowywane na dysku poza nagraniami MindZen VMS. MindZen VMS nie śledzi wykorzystania magazynu poza swoimi nagraniami."
       },
       "title": "Magazyn kamery",
       "camera": "Kamera",
@@ -161,7 +161,7 @@
     "overview": "Przegląd",
     "recordings": {
       "title": "Nagrania",
-      "tips": "Ta wartość reprezentuje całkowite miejsce zajmowane przez nagrania w bazie danych Frigate. Frigate nie śledzi wykorzystania magazynu dla wszystkich plików na twoim dysku.",
+      "tips": "Ta wartość reprezentuje całkowite miejsce zajmowane przez nagrania w bazie danych MindZen VMS. MindZen VMS nie śledzi wykorzystania magazynu dla wszystkich plików na twoim dysku.",
       "earliestRecording": "Najwcześniejsze dostępne nagranie:"
     },
     "shm": {

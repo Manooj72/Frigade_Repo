@@ -1,15 +1,15 @@
 {
   "documentTitle": {
-    "cameras": "Kamerastatistikk - Frigate",
-    "storage": "Lagringsstatistikk - Frigate",
+    "cameras": "Kamerastatistikk - MindZen VMS",
+    "storage": "Lagringsstatistikk - MindZen VMS",
     "logs": {
-      "frigate": "Frigate-logger - Frigate",
-      "go2rtc": "Go2RTC-logger - Frigate",
-      "nginx": "Nginx-logger - Frigate",
-      "websocket": "Meldingslogger - Frigate"
+      "frigate": "MindZen VMS-logger - MindZen VMS",
+      "go2rtc": "Go2RTC-logger - MindZen VMS",
+      "nginx": "Nginx-logger - MindZen VMS",
+      "websocket": "Meldingslogger - MindZen VMS"
     },
-    "general": "Generell statistikk - Frigate",
-    "enrichments": "Statistikk for utvidelser - Frigate"
+    "general": "Generell statistikk - MindZen VMS",
+    "enrichments": "Statistikk for utvidelser - MindZen VMS"
   },
   "logs": {
     "copy": {
@@ -125,7 +125,7 @@
     "recordings": {
       "earliestRecording": "Tidligste opptak tilgjengelig:",
       "title": "Opptak",
-      "tips": "Denne verdien representerer total lagringsplass brukt av opptakene i Frigates database. Frigate sporer ikke lagringsbruk for alle filer på disken din."
+      "tips": "Denne verdien representerer total lagringsplass brukt av opptakene i MindZen VMSs database. MindZen VMS sporer ikke lagringsbruk for alle filer på disken din."
     },
     "cameraStorage": {
       "storageUsed": "Lagringsbruk",
@@ -136,7 +136,7 @@
       "percentageOfTotalUsed": "Prosentandel av tilgjengelig",
       "unused": {
         "title": "Ubrukt",
-        "tips": "Denne verdien representerer kanskje ikke nøyaktig den ledige plassen Frigate har tilgang til, dersom det finnes andre filer lagret på disken. Frigate sporer kun lagring brukt av egne opptak."
+        "tips": "Denne verdien representerer kanskje ikke nøyaktig den ledige plassen MindZen VMS har tilgang til, dersom det finnes andre filer lagret på disken. MindZen VMS sporer kun lagring brukt av egne opptak."
       }
     },
     "title": "Lagring",

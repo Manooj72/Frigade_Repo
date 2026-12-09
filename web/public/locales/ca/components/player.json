@@ -23,7 +23,7 @@
   "noPreviewFound": "No s'ha trobat previsualització",
   "noPreviewFoundFor": "No s'ha trobat cap previsualització per a {{cameraName}}",
   "submitFrigatePlus": {
-    "title": "Enviar aquesta imatge a Frigate+?",
+    "title": "Enviar aquesta imatge a MindZen VMS+?",
     "submit": "Enviar",
     "previewError": "No s'ha pogut carregar la vista prèvia de la instantània. És possible que l'enregistrament no estigui disponible en aquest moment."
   },
@@ -34,10 +34,10 @@
   },
   "toast": {
     "success": {
-      "submittedFrigatePlus": "Fotograma enviat correctament a Frigate+"
+      "submittedFrigatePlus": "Fotograma enviat correctament a MindZen VMS+"
     },
     "error": {
-      "submitFrigatePlusFailed": "Error al enviar fotograma a Frigate+",
+      "submitFrigatePlusFailed": "Error al enviar fotograma a MindZen VMS+",
       "playRecordingsFailed": "No s'han pogut reproduir els enregistraments (error {{code}}): {{message}}"
     }
   },

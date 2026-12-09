@@ -133,7 +133,7 @@ export default function SetupComplete({
   if (restarting) {
     return (
       <div className="flex flex-col items-center gap-6 py-12">
-        <Logo className="h-12 w-12" />
+        <Logo className="h-12 w-auto" />
         <ActivityIndicator />
         <div className="text-center">
           <p className="font-semibold">

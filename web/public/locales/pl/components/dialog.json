@@ -1,18 +1,18 @@
 {
   "restart": {
-    "title": "Czy na pewno chcesz ponownie uruchomić Frigate?",
+    "title": "Czy na pewno chcesz ponownie uruchomić MindZen VMS?",
     "button": "Uruchom ponownie",
     "restarting": {
-      "title": "Frigate uruchamia się ponownie",
+      "title": "MindZen VMS uruchamia się ponownie",
       "content": "Strona odświeży się za {{countdown}} sekund.",
       "button": "Wymuś odświeżenie"
     },
-    "description": "Spowoduje to chwilowe zatrzymanie Frigate i ponowne uruchomienie."
+    "description": "Spowoduje to chwilowe zatrzymanie MindZen VMS i ponowne uruchomienie."
   },
   "explore": {
     "plus": {
       "submitToPlus": {
-        "label": "Wyślij do Frigate+",
+        "label": "Wyślij do MindZen VMS+",
         "desc": "Obiekty w miejscach, których chcesz unikać, nie są fałszywymi alarmami. Zgłaszanie ich jako fałszywe alarmy zdezorientuje model."
       },
       "review": {
@@ -23,10 +23,10 @@
           "ask_a": "Czy ten obiekt to <code>{{label}}</code>?",
           "ask_an": "Czy ten obiekt to <code>{{label}}</code>?",
           "ask_full": "Czy ten obiekt to <code>{{untranslatedLabel}}</code> ({{translatedLabel}})?",
-          "label": "Potwierdź tę etykietę dla Frigate Plus"
+          "label": "Potwierdź tę etykietę dla MindZen VMS Plus"
         },
         "toast": {
-          "error": "Nie udało się przesłać do Frigate+. Sprawdź połączenie sieciowe i spróbuj ponownie."
+          "error": "Nie udało się przesłać do MindZen VMS+. Sprawdź połączenie sieciowe i spróbuj ponownie."
         }
       }
     },
@@ -159,10 +159,10 @@
     "shareTimestamp": {
       "label": "Udostępnij znacznik czasu",
       "title": "Udostępnij znacznik czasu",
-      "description": "Udostępnij adres URL z aktualnym znacznikiem czasu pozycji odtwarzacza lub wybierz niestandardowy znacznik czasu. Należy pamiętać, że nie jest to publiczny link udostępniania i jest dostępny wyłącznie dla użytkowników mających dostęp do Frigate i tej kamery.",
+      "description": "Udostępnij adres URL z aktualnym znacznikiem czasu pozycji odtwarzacza lub wybierz niestandardowy znacznik czasu. Należy pamiętać, że nie jest to publiczny link udostępniania i jest dostępny wyłącznie dla użytkowników mających dostęp do MindZen VMS i tej kamery.",
       "custom": "Własny znacznik czasu",
       "button": "Udostępnij adres URL ze znacznikiem czasu",
-      "shareTitle": "Znacznik czasu przeglądu Frigate: {{camera}}"
+      "shareTitle": "Znacznik czasu przeglądu MindZen VMS: {{camera}}"
     }
   },
   "streaming": {

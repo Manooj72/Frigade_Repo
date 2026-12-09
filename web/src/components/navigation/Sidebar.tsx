@@ -12,9 +12,9 @@ function Sidebar() {
     <aside className="scrollbar-container scrollbar-hidden absolute inset-y-0 left-0 z-10 flex w-[232px] flex-col justify-between overflow-y-auto border-r border-border bg-card px-3 py-4">
       <span tabIndex={0} className="sr-only" />
       <div className="flex w-full flex-col gap-1">
-        <Link to="/" className="mb-4 flex items-center gap-3 px-3">
-          <Logo className="size-8 text-selected" />
-          <span className="text-[15px] font-bold tracking-wide">Frigate</span>
+        <Link to="/" className="mb-4 flex items-center px-3">
+          {/* mindZen wordmark replaces the old icon + "Frigate" text */}
+          <Logo className="h-12 w-auto" />
         </Link>
         {navbarLinks.map((item) => (
           <NavItem key={item.id} item={item} Icon={item.icon} showLabel />

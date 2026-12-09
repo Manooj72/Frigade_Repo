@@ -1,13 +1,13 @@
 {
   "documentTitle": {
-    "cameras": "Statusi kamera - Frigate",
-    "storage": "Statistika skladištenja - Frigate",
+    "cameras": "Statusi kamera - MindZen VMS",
+    "storage": "Statistika skladištenja - MindZen VMS",
     "general": "Општа статистика - Фригејт",
-    "enrichments": "Statistika obogaćivanja - Frigate",
+    "enrichments": "Statistika obogaćivanja - MindZen VMS",
     "logs": {
-      "frigate": "Frigate logovi - Frigate",
-      "go2rtc": "Go2RTC dnevnici - Frigate",
-      "nginx": "Nginx logovi - Frigate"
+      "frigate": "MindZen VMS logovi - MindZen VMS",
+      "go2rtc": "Go2RTC dnevnici - MindZen VMS",
+      "nginx": "Nginx logovi - MindZen VMS"
     }
   },
   "title": "Sistem",

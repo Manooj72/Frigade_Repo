@@ -4,10 +4,10 @@
     "disable": "Kétirányú kommunikáció tiltása"
   },
   "documentTitle": {
-    "default": "Élő - Frigate"
+    "default": "Élő - MindZen VMS"
   },
   "lowBandwidthMode": "Alacsony felbontású mód",
-  "documentTitle.withCamera": "{{camera}} - Élő - Frigate",
+  "documentTitle.withCamera": "{{camera}} - Élő - MindZen VMS",
   "cameraAudio": {
     "disable": "Kamera hangjának kikapcsolása",
     "enable": "Kamera hangjának bekapcsolása"

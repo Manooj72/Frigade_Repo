@@ -1,15 +1,15 @@
 {
   "documentTitle": {
-    "storage": "Estadísticas de almacenamiento - Frigate",
-    "general": "Estadísticas generales - Frigate",
+    "storage": "Estadísticas de almacenamiento - MindZen VMS",
+    "general": "Estadísticas generales - MindZen VMS",
     "logs": {
-      "frigate": "Registros de Frigate - Frigate",
-      "go2rtc": "Registros de Go2RTC - Frigate",
-      "nginx": "Registros de Nginx - Frigate",
+      "frigate": "Registros de MindZen VMS - MindZen VMS",
+      "go2rtc": "Registros de Go2RTC - MindZen VMS",
+      "nginx": "Registros de Nginx - MindZen VMS",
       "websocket": "Mensajes Logs - Frigata"
     },
-    "cameras": "Estadísticas de cámaras - Frigate",
-    "enrichments": "Estadísticas de Enriquecimientos - Frigate"
+    "cameras": "Estadísticas de cámaras - MindZen VMS",
+    "enrichments": "Estadísticas de Enriquecimientos - MindZen VMS"
   },
   "logs": {
     "copy": {
@@ -125,7 +125,7 @@
   "storage": {
     "recordings": {
       "title": "Grabaciones",
-      "tips": "Este valor representa el almacenamiento total utilizado por las grabaciones en la base de datos de Frigate. Frigate no realiza un seguimiento del uso de almacenamiento de todos los archivos en tu disco.",
+      "tips": "Este valor representa el almacenamiento total utilizado por las grabaciones en la base de datos de MindZen VMS. MindZen VMS no realiza un seguimiento del uso de almacenamiento de todos los archivos en tu disco.",
       "earliestRecording": "Grabación más antigua disponible:"
     },
     "overview": "Resumen",
@@ -136,7 +136,7 @@
       "camera": "Cámara",
       "unused": {
         "title": "No Utilizado",
-        "tips": "Este valor puede no representar con precisión el espacio libre disponible para Frigate si tienes otros archivos almacenados en tu disco además de las grabaciones de Frigate. Frigate no realiza un seguimiento del uso de almacenamiento fuera de sus grabaciones."
+        "tips": "Este valor puede no representar con precisión el espacio libre disponible para MindZen VMS si tienes otros archivos almacenados en tu disco además de las grabaciones de MindZen VMS. MindZen VMS no realiza un seguimiento del uso de almacenamiento fuera de sus grabaciones."
       },
       "title": "Almacenamiento de la Cámara",
       "storageUsed": "Almacenamiento",

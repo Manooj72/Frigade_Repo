@@ -1,13 +1,13 @@
 {
   "documentTitle": {
-    "cameras": "鏡頭統計 - Frigate",
-    "storage": "儲存裝置統計 - Frigate",
-    "general": "一般統計 - Frigate",
-    "enrichments": "進階功能統計 - Frigate",
+    "cameras": "鏡頭統計 - MindZen VMS",
+    "storage": "儲存裝置統計 - MindZen VMS",
+    "general": "一般統計 - MindZen VMS",
+    "enrichments": "進階功能統計 - MindZen VMS",
     "logs": {
-      "frigate": "Frigate 日誌 - Frigate",
-      "nginx": "Nginx 日誌 - Frigate",
-      "go2rtc": "Go2RTC 日誌 - Frigate"
+      "frigate": "MindZen VMS 日誌 - MindZen VMS",
+      "nginx": "Nginx 日誌 - MindZen VMS",
+      "go2rtc": "Go2RTC 日誌 - MindZen VMS"
     }
   },
   "title": "系統",
@@ -99,7 +99,7 @@
     "recordings": {
       "title": "錄影檔案",
       "earliestRecording": "最早可用錄影檔案：",
-      "tips": "此數值代表 Frigate 資料庫中錄影檔案的總儲存使用量。Frigate 不會追蹤磁碟上所有檔案的儲存使用量。"
+      "tips": "此數值代表 MindZen VMS 資料庫中錄影檔案的總儲存使用量。MindZen VMS 不會追蹤磁碟上所有檔案的儲存使用量。"
     },
     "cameraStorage": {
       "camera": "鏡頭",
@@ -107,7 +107,7 @@
       "storageUsed": "已使用儲存",
       "bandwidth": "每小時使用量",
       "unused": {
-        "tips": "若您的磁碟中存有其他檔案，該數值可能無法準確反映 Frigate 可用的空間。Frigate 只追蹤其錄影檔案的儲存使用量。",
+        "tips": "若您的磁碟中存有其他檔案，該數值可能無法準確反映 MindZen VMS 可用的空間。MindZen VMS 只追蹤其錄影檔案的儲存使用量。",
         "title": "未使用"
       },
       "title": "鏡頭儲存",

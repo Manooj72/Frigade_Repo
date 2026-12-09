@@ -1,14 +1,14 @@
 {
   "documentTitle": {
-    "cameras": "カメラ統計情報 - Frigate",
-    "general": "一般統計 - Frigate",
-    "storage": "ストレージ統計 - Frigate",
-    "enrichments": "高度解析統計 - Frigate",
+    "cameras": "カメラ統計情報 - MindZen VMS",
+    "general": "一般統計 - MindZen VMS",
+    "storage": "ストレージ統計 - MindZen VMS",
+    "enrichments": "高度解析統計 - MindZen VMS",
     "logs": {
-      "frigate": "Frigate ログ - Frigate",
-      "go2rtc": "Go2RTC ログ - Frigate",
-      "nginx": "Nginx ログ - Frigate",
-      "websocket": "メッセージログ - Frigate"
+      "frigate": "MindZen VMS ログ - MindZen VMS",
+      "go2rtc": "Go2RTC ログ - MindZen VMS",
+      "nginx": "Nginx ログ - MindZen VMS",
+      "websocket": "メッセージログ - MindZen VMS"
     }
   },
   "title": "システム",
@@ -127,7 +127,7 @@
     "overview": "概要",
     "recordings": {
       "title": "録画",
-      "tips": "この値は Frigate のデータベースで録画が使用している総ストレージ量を表します。Frigate はディスク上のすべてのファイルの使用量を追跡しているわけではありません。",
+      "tips": "この値は MindZen VMS のデータベースで録画が使用している総ストレージ量を表します。MindZen VMS はディスク上のすべてのファイルの使用量を追跡しているわけではありません。",
       "earliestRecording": "利用可能な最古の録画:"
     },
     "shm": {
@@ -147,7 +147,7 @@
       "bandwidth": "帯域幅",
       "unused": {
         "title": "未使用",
-        "tips": "Frigate の録画以外にドライブへ保存しているファイルがある場合、この値は Frigate が利用できる空き容量を正確に表さないことがあります。Frigate は録画以外のストレージ使用量を追跡しません。"
+        "tips": "MindZen VMS の録画以外にドライブへ保存しているファイルがある場合、この値は MindZen VMS が利用できる空き容量を正確に表さないことがあります。MindZen VMS は録画以外のストレージ使用量を追跡しません。"
       }
     }
   },

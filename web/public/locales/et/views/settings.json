@@ -130,7 +130,7 @@
       "failure": "Viga kaamera '{{cameraName}}' salvestamisel."
     },
     "title": "Lisa kaamera",
-    "description": "Uue kaamera lisamiseks oma Frigate paigaldisesse järgige alltoodud samme."
+    "description": "Uue kaamera lisamiseks oma MindZen VMS paigaldisesse järgige alltoodud samme."
   },
   "users": {
     "updatePassword": "Lähtesta salasõna",
@@ -242,22 +242,22 @@
     }
   },
   "documentTitle": {
-    "default": "Seadistused - Frigate",
-    "authentication": "Autentimise seaded - Frigate",
-    "cameraReview": "Kaamerate kordusvaatuste seaded - Frigate",
-    "general": "Profiili seaded - Frigate",
-    "frigatePlus": "Frigate+ seaded - Frigate",
-    "notifications": "Teavituste seaded - Frigate",
-    "cameraManagement": "Kaamerate haldus - Frigate",
-    "masksAndZones": "Maskide ja tsoonide haldus - Frigate",
-    "object": "Silumine ja veaotsing - Frigate",
-    "enrichments": "Rikastamise seaded - Frigate",
-    "motionTuner": "Liikumise häälestaja – Frigate",
-    "globalConfig": "Globaalsed seaded – Frigate",
-    "cameraConfig": "Kaamera seaded - Frigate",
-    "detectorsAndModel": "Detektorid ja mudel – Frigate",
-    "maintenance": "Hooldus – Frigate",
-    "profiles": "Profiilid - Frigate"
+    "default": "Seadistused - MindZen VMS",
+    "authentication": "Autentimise seaded - MindZen VMS",
+    "cameraReview": "Kaamerate kordusvaatuste seaded - MindZen VMS",
+    "general": "Profiili seaded - MindZen VMS",
+    "frigatePlus": "MindZen VMS+ seaded - MindZen VMS",
+    "notifications": "Teavituste seaded - MindZen VMS",
+    "cameraManagement": "Kaamerate haldus - MindZen VMS",
+    "masksAndZones": "Maskide ja tsoonide haldus - MindZen VMS",
+    "object": "Silumine ja veaotsing - MindZen VMS",
+    "enrichments": "Rikastamise seaded - MindZen VMS",
+    "motionTuner": "Liikumise häälestaja – MindZen VMS",
+    "globalConfig": "Globaalsed seaded – MindZen VMS",
+    "cameraConfig": "Kaamera seaded - MindZen VMS",
+    "detectorsAndModel": "Detektorid ja mudel – MindZen VMS",
+    "maintenance": "Hooldus – MindZen VMS",
+    "profiles": "Profiilid - MindZen VMS"
   },
   "general": {
     "title": "Kasutajaliidese seadistused",
@@ -329,10 +329,10 @@
     }
   },
   "frigatePlus": {
-    "title": "Frigate+ seadistused",
-    "unsavedChanges": "Frigate+ seadistuste muudatused on salvestamata",
+    "title": "MindZen VMS+ seadistused",
+    "unsavedChanges": "MindZen VMS+ seadistuste muudatused on salvestamata",
     "toast": {
-      "success": "Frigate+ seadistuste muudatused on salvestatud. Muudatuste kasutuselevõtmiseks käivita Frigate uuesti."
+      "success": "MindZen VMS+ seadistuste muudatused on salvestatud. Muudatuste kasutuselevõtmiseks käivita MindZen VMS uuesti."
     },
     "snapshotConfig": {
       "title": "Hetkvõtte seadistused",
@@ -420,7 +420,7 @@
     "users": "Kasutajad",
     "roles": "Rollid",
     "notifications": "Teavitused",
-    "frigateplus": "Frigate+",
+    "frigateplus": "MindZen VMS+",
     "cameraReview": "Ülevaatamine",
     "profiles": "Profiilid",
     "integrationLpr": "Sõidukite numbrimärkide tuvastus",
@@ -537,7 +537,7 @@
     "title": "Andmerikastuse seadistused",
     "restart_required": "Taaskäivitamine on vajalik (Andmerikastuse seadeid on muudetud)",
     "toast": {
-      "success": "Andmerikastamise seaded on salvestatud. Muudatuste rakendamiseks taaskäivitage Frigate.",
+      "success": "Andmerikastamise seaded on salvestatud. Muudatuste rakendamiseks taaskäivitage MindZen VMS.",
       "error": "Seadete muudatuste salvestamine ebaõnnestus: {{errorMessage}}"
     }
   },
@@ -549,7 +549,7 @@
     },
     "object_descriptions": {
       "title": "Generatiivse tehisaru objektikirjeldused",
-      "desc": "Luba/keela ajutiselt selle kaamera jaoks generatiivse tehisaru objektikirjeldused kuni Frigate'i taaskäivitamiseni. Kui see on keelatud, ei küsita selle kaamera jälgitavate objektide kohta tehisintellekti poolt loodud kirjeldusi."
+      "desc": "Luba/keela ajutiselt selle kaamera jaoks generatiivse tehisaru objektikirjeldused kuni MindZen VMS'i taaskäivitamiseni. Kui see on keelatud, ei küsita selle kaamera jälgitavate objektide kohta tehisintellekti poolt loodud kirjeldusi."
     },
     "review_descriptions": {
       "title": "Generatiivne tehisaru ülevaatamisele kuuluva sisu kirjedlused"

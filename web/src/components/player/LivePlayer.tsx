@@ -30,6 +30,7 @@ import { useCameraFriendlyName } from "@/hooks/use-camera-friendly-name";
 import { ImageShadowOverlay } from "../overlay/ImageShadowOverlay";
 import { getTranslatedLabel } from "@/utils/i18n";
 import { formatList } from "@/utils/stringUtil";
+import StateClassificationBadges from "../indicators/StateClassificationBadges";
 
 type LivePlayerProps = {
   cameraRef?: (ref: HTMLDivElement | null) => void;
@@ -571,6 +572,12 @@ export default function LivePlayer({
             <MdCircle className="mr-2 size-2 animate-pulse text-danger shadow-danger drop-shadow-md" />
           )}
       </div>
+      {cameraEnabled && !offline && (
+        <StateClassificationBadges
+          camera={cameraConfig.name}
+          className="absolute bottom-2 right-2 z-40 max-w-[70%]"
+        />
+      )}
       {showStats && (
         <PlayerStats
           stats={stats}

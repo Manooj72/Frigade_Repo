@@ -12,7 +12,7 @@ export default function SetupWelcome({ onNext, onSkip }: SetupWelcomeProps) {
 
   return (
     <div className="flex flex-col items-center gap-6 py-4">
-      <Logo className="h-16 w-16" />
+      <Logo className="h-16 w-auto" />
       <div className="text-center">
         <h2 className="text-2xl font-semibold">
           {t("setupWizard.welcome.title")}

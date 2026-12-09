@@ -1,15 +1,15 @@
 {
   "documentTitle": {
-    "general": "Üldine statistika - Frigate",
-    "cameras": "Kaamerate statistika - Frigate",
-    "storage": "Andmeruumi statistika - Frigate",
+    "general": "Üldine statistika - MindZen VMS",
+    "cameras": "Kaamerate statistika - MindZen VMS",
+    "storage": "Andmeruumi statistika - MindZen VMS",
     "logs": {
-      "frigate": "Frigate logid - Frigate",
-      "go2rtc": "Go2RTC logid - Frigate",
-      "nginx": "Nginx logid - Frigate",
-      "websocket": "Sõnumite logid - Frigate"
+      "frigate": "MindZen VMS logid - MindZen VMS",
+      "go2rtc": "Go2RTC logid - MindZen VMS",
+      "nginx": "Nginx logid - MindZen VMS",
+      "websocket": "Sõnumite logid - MindZen VMS"
     },
-    "enrichments": "Rikastus statistika - Frigate"
+    "enrichments": "Rikastus statistika - MindZen VMS"
   },
   "logs": {
     "download": {
@@ -144,7 +144,7 @@
       "camera": "Kaamera",
       "unused": {
         "title": "Kasutamata",
-        "tips": "See väärtus ei pruugi Frigate'i jaoks saadaolevat vaba ruumi täpselt kajastada, kui teie draivil on lisaks Frigate'i salvestistele ka muid faile. Frigate ei jälgi salvestusruumi kasutamist väljaspool oma salvestisi."
+        "tips": "See väärtus ei pruugi MindZen VMS'i jaoks saadaolevat vaba ruumi täpselt kajastada, kui teie draivil on lisaks MindZen VMS'i salvestistele ka muid faile. MindZen VMS ei jälgi salvestusruumi kasutamist väljaspool oma salvestisi."
       },
       "bandwidth": "Ribalaius",
       "storageUsed": "Salvestusmaht",

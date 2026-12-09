@@ -1,16 +1,16 @@
 {
   "documentTitle": {
-    "cameras": "Cameras Stats - Frigate",
-    "storage": "Storage Stats - Frigate",
-    "general": "General Stats - Frigate",
-    "enrichments": "Enrichments Stats - Frigate",
+    "cameras": "Cameras Stats - MindZen VMS",
+    "storage": "Storage Stats - MindZen VMS",
+    "general": "General Stats - MindZen VMS",
+    "enrichments": "Enrichments Stats - MindZen VMS",
     "logs": {
-      "frigate": "Frigate Logs - Frigate",
-      "go2rtc": "Go2RTC Logs - Frigate",
-      "nginx": "Nginx Logs - Frigate",
-      "websocket": "Messages Logs - Frigate"
+      "frigate": "MindZen VMS Logs - MindZen VMS",
+      "go2rtc": "Go2RTC Logs - MindZen VMS",
+      "nginx": "Nginx Logs - MindZen VMS",
+      "websocket": "Messages Logs - MindZen VMS"
     },
-    "health": "Health - Frigate"
+    "health": "Health - MindZen VMS"
   },
   "title": "System",
   "metrics": "System metrics",
@@ -20,7 +20,7 @@
     "title": "Health",
     "notices": {
       "title": "Notices",
-      "empty": "Your Frigate installation is healthy",
+      "empty": "Your MindZen VMS installation is healthy",
       "acknowledge": "Acknowledge",
       "acknowledgeHint": "Hide until this happens again",
       "mute": "Mute",
@@ -55,7 +55,7 @@
         "shm_too_low": "/dev/shm allocation ({{total}} MB) should be increased to at least {{min}} MB",
         "failed_login_one": "Failed login attempt for {{user}}",
         "failed_login_other": "Failed login attempts for {{user}}",
-        "update_available": "Frigate {{version}} is available"
+        "update_available": "MindZen VMS {{version}} is available"
       },
       "streamPrefix": "Stream {{index}}: {{message}}",
       "streamPrefixRestream": "Stream {{index}} (via go2rtc): {{message}}",
@@ -79,7 +79,7 @@
       "nothingConfigured": "Nothing configured",
       "allCameras": "All cameras",
       "probeUnavailable": "Hardware detection is unavailable",
-      "justStarted": "Frigate just started",
+      "justStarted": "MindZen VMS just started",
       "deviceNotFound": "{{devices}} was not found on this system",
       "detectorNotRunning": "Detector process is not running",
       "inferenceVerySlow": "Inference is very slow ({{speed}} ms)",
@@ -226,7 +226,7 @@
     "overview": "Overview",
     "recordings": {
       "title": "Recordings",
-      "tips": "This value represents the total storage used by the recordings in Frigate's database. Frigate does not track storage usage for all files on your disk.",
+      "tips": "This value represents the total storage used by the recordings in MindZen VMS's database. MindZen VMS does not track storage usage for all files on your disk.",
       "earliestRecording": "Earliest recording available:"
     },
     "shm": {
@@ -246,7 +246,7 @@
       "bandwidth": "Bandwidth",
       "unused": {
         "title": "Unused",
-        "tips": "This value may not accurately represent the free space available to Frigate if you have other files stored on your drive beyond Frigate's recordings. Frigate does not track storage usage outside of its recordings."
+        "tips": "This value may not accurately represent the free space available to MindZen VMS if you have other files stored on your drive beyond MindZen VMS's recordings. MindZen VMS does not track storage usage outside of its recordings."
       },
       "subStream": {
         "information": "Sub Stream Storage Information",

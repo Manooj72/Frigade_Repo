@@ -24,9 +24,9 @@
     "aria": "Выбрати події",
     "noFoundForTimePeriod": "За цей період подій не знайдено."
   },
-  "documentTitle": "Перегляд подiя - Frigate",
+  "documentTitle": "Перегляд подiя - MindZen VMS",
   "recordings": {
-    "documentTitle": "Записи - Frigate"
+    "documentTitle": "Записи - MindZen VMS"
   },
   "calendarFilter": {
     "last24Hours": "Останні 24 години"

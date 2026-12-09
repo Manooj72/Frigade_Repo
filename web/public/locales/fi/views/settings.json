@@ -1,23 +1,23 @@
 {
   "documentTitle": {
-    "masksAndZones": "Peite ja vyöhykemuokkain - Frigate",
-    "motionTuner": "Liikesäädin - Frigate",
-    "default": "Asetukset - Frigate",
-    "general": "Yleiset asetukset - Frigate",
-    "frigatePlus": "Frigate+ asetukset - Frigate",
-    "object": "Virheenjäljitys - Frigate",
-    "authentication": "Autentikointiasetukset - Frigate",
-    "notifications": "Ilmoitusasetukset - Frigate",
-    "enrichments": "Laajennusasetukset – Frigate",
-    "cameraManagement": "Hallitse Kameroita - Frigate",
-    "globalConfig": "Globaali konfiguraatio - Frigate",
-    "cameraConfig": "Kamera konfiguraatio - Frigate"
+    "masksAndZones": "Peite ja vyöhykemuokkain - MindZen VMS",
+    "motionTuner": "Liikesäädin - MindZen VMS",
+    "default": "Asetukset - MindZen VMS",
+    "general": "Yleiset asetukset - MindZen VMS",
+    "frigatePlus": "MindZen VMS+ asetukset - MindZen VMS",
+    "object": "Virheenjäljitys - MindZen VMS",
+    "authentication": "Autentikointiasetukset - MindZen VMS",
+    "notifications": "Ilmoitusasetukset - MindZen VMS",
+    "enrichments": "Laajennusasetukset – MindZen VMS",
+    "cameraManagement": "Hallitse Kameroita - MindZen VMS",
+    "globalConfig": "Globaali konfiguraatio - MindZen VMS",
+    "cameraConfig": "Kamera konfiguraatio - MindZen VMS"
   },
   "menu": {
     "ui": "Käyttöliittymä",
     "cameras": "Kameroiden asetukset",
     "users": "Käyttäjät",
-    "frigateplus": "Frigate+",
+    "frigateplus": "MindZen VMS+",
     "masksAndZones": "Maskit / alueet",
     "debug": "Debuggaus",
     "motionTuner": "Liikesäädin",
@@ -136,7 +136,7 @@
     },
     "zones": {
       "label": "Vyöhykkeet",
-      "documentTitle": "Muokkaa vyöhykkeitä - Frigate",
+      "documentTitle": "Muokkaa vyöhykkeitä - MindZen VMS",
       "edit": "Myokkaa vyöhykettä",
       "inertia": {
         "title": "Inertia",
@@ -199,7 +199,7 @@
       "context": {
         "title": "Liikepeittoja käytetään estämään ei-toivottujen liiketyyppien (esimerkiksi puiden oksat, kameroiden aikaleimat) aiheuttamat tunnistukset. Liikepeittoja tulisi käyttää <em>hyvin säästeliäästi</em>, sillä liiallinen maskaus vaikeuttaa kohteiden seurantaa."
       },
-      "documentTitle": "Muokkaa liikepeittoa - Frigate",
+      "documentTitle": "Muokkaa liikepeittoa - MindZen VMS",
       "desc": {
         "title": "Liikepeittoa käytetään estämään ei-toivottujen liiketyyppien aiheuttamat tunnistukset. Liiallinen peittäminen vaikeuttaa kohteiden seurantaa.",
         "documentation": "Dokumentaatio"
@@ -233,7 +233,7 @@
           "noName": "Kohdepeitto on tallennettu. Käynnistä Frigatti uudelleen muutosten käyttöönottamiseksi."
         }
       },
-      "documentTitle": "Muokkaa kohdepeittoa - Frigate",
+      "documentTitle": "Muokkaa kohdepeittoa - MindZen VMS",
       "desc": {
         "title": "Objektisuodatinpeittoja käytetään suodattamaan pois väärät positiiviset tulokset tietylle kohdetyypille sijainnin perusteella.",
         "documentation": "Dokumentaatio"
@@ -285,7 +285,7 @@
     "title": "Käyttäjät",
     "management": {
       "title": "Käyttäjien hallinta",
-      "desc": "Hallinnoi tämän Frigate-instanssin käyttäjätilejä."
+      "desc": "Hallinnoi tämän MindZen VMS-instanssin käyttäjätilejä."
     },
     "addUser": "Lisää käyttäjä",
     "updatePassword": "Päivitä salasana",
@@ -330,7 +330,7 @@
   "motionDetectionTuner": {
     "title": "Liiketunnistuksen säätäminen",
     "desc": {
-      "title": "Frigate käyttää liiketunnistusta ensimmäisenä tarkistuksena nähdäkseen, tapahtuuko kuvassa jotain, mikä kannattaisi tarkistaa objektitunnistuksella.",
+      "title": "MindZen VMS käyttää liiketunnistusta ensimmäisenä tarkistuksena nähdäkseen, tapahtuuko kuvassa jotain, mikä kannattaisi tarkistaa objektitunnistuksella.",
       "documentation": "Lue liikkeensäädön opas"
     },
     "Threshold": {
@@ -410,7 +410,7 @@
         },
         "actions": {
           "title": "Toiminnot",
-          "desc": "Oletuksena Frigate lähettää MQTT-viestin kaikille laukaisimille. Valitse lisätoiminto, joka suoritetaan, kun tämä laukaisija laukeaa.",
+          "desc": "Oletuksena MindZen VMS lähettää MQTT-viestin kaikille laukaisimille. Valitse lisätoiminto, joka suoritetaan, kun tämä laukaisija laukeaa.",
           "error": {
             "min": "Vähintään yksi toiminto on valittava."
           }
@@ -444,7 +444,7 @@
         "desc": "Semanttisen haun upotuksiin käytetyn mallin koko."
       },
       "title": "Semanttinen haku",
-      "desc": "Semanttisen haun avulla Frigatessa voit etsiä seurattavia kohteita tarkistettavista kohteista joko kuvan, käyttäjän määrittämän tekstikuvauksen tai automaattisesti luodun kuvauksen avulla.",
+      "desc": "Semanttisen haun avulla MindZen VMSssa voit etsiä seurattavia kohteita tarkistettavista kohteista joko kuvan, käyttäjän määrittämän tekstikuvauksen tai automaattisesti luodun kuvauksen avulla.",
       "reindexNow": {
         "label": "Uudelleenindeksoi nyt",
         "desc": "Uudelleindeksointi luo uudelleen upotukset kaikille seuratuille objekteille. Tämä prosessi suoritetaan taustalla ja voi kuormittaa prosessorin maksimiin ja viedä melko paljon aikaa riippuen seurattujen objektien määrästä.",
@@ -453,7 +453,7 @@
     },
     "faceRecognition": {
       "title": "Kasvojentunnistus",
-      "desc": "Kasvojentunnistuksen avulla ihmisille voidaan antaa nimiä, ja kun heidän kasvonsa tunnistetaan, Frigate lisää henkilön nimen alaluokaksi. Nämä tiedot näkyvät käyttöliittymässä, suodattimissa ja ilmoituksissa.",
+      "desc": "Kasvojentunnistuksen avulla ihmisille voidaan antaa nimiä, ja kun heidän kasvonsa tunnistetaan, MindZen VMS lisää henkilön nimen alaluokaksi. Nämä tiedot näkyvät käyttöliittymässä, suodattimissa ja ilmoituksissa.",
       "modelSize": {
         "label": "Mallin koko",
         "desc": "Kasvojentunnistuksessa käytettävän mallin koko.",

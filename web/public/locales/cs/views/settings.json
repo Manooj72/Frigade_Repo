@@ -1,25 +1,25 @@
 {
   "documentTitle": {
-    "default": "Nastavení - Frigate",
-    "authentication": "Nastavení ověřování - Frigate",
-    "notifications": "Nastavení notifikací - Frigate",
-    "masksAndZones": "Editor masky a zón - Frigate",
-    "motionTuner": "Ladění detekce pohybu - Frigate",
-    "object": "Ladění - Frigate",
-    "general": "Nastavení rozhraní - Frigate",
-    "frigatePlus": "Frigate+ nastavení - Frigate",
-    "enrichments": "Nastavení obohacení - Frigate",
-    "cameraManagement": "Správa kamer - Frigate",
-    "cameraReview": "Nastavení kontroly kamery - Frigate"
+    "default": "Nastavení - MindZen VMS",
+    "authentication": "Nastavení ověřování - MindZen VMS",
+    "notifications": "Nastavení notifikací - MindZen VMS",
+    "masksAndZones": "Editor masky a zón - MindZen VMS",
+    "motionTuner": "Ladění detekce pohybu - MindZen VMS",
+    "object": "Ladění - MindZen VMS",
+    "general": "Nastavení rozhraní - MindZen VMS",
+    "frigatePlus": "MindZen VMS+ nastavení - MindZen VMS",
+    "enrichments": "Nastavení obohacení - MindZen VMS",
+    "cameraManagement": "Správa kamer - MindZen VMS",
+    "cameraReview": "Nastavení kontroly kamery - MindZen VMS"
   },
   "frigatePlus": {
     "toast": {
       "error": "Chyba při ukládání změn konfigurace: {{errorMessage}}",
-      "success": "Nastavení Frigate+ byla uložena. Restartujte Frigate+ pro aplikování změn."
+      "success": "Nastavení MindZen VMS+ byla uložena. Restartujte MindZen VMS+ pro aplikování změn."
     },
     "modelInfo": {
       "cameras": "Kamery",
-      "modelSelect": "Zde můžete vybrat dostupné modely ze služby Frigate+. Upozorňujeme, že lze zvolit pouze modely kompatibilní s aktuální konfigurací detektoru.",
+      "modelSelect": "Zde můžete vybrat dostupné modely ze služby MindZen VMS+. Upozorňujeme, že lze zvolit pouze modely kompatibilní s aktuální konfigurací detektoru.",
       "loadingAvailableModels": "Načítám dostupné modely…",
       "plusModelType": {
         "baseModel": "Základní Model",
@@ -35,24 +35,24 @@
       "baseModel": "Základní Model"
     },
     "snapshotConfig": {
-      "desc": "Odesílání do Frigate+ vyžaduje, aby byly ve vaší konfiguraci povoleny jak běžné snímky, tak snímky typu <code>clean_copy</code>.",
+      "desc": "Odesílání do MindZen VMS+ vyžaduje, aby byly ve vaší konfiguraci povoleny jak běžné snímky, tak snímky typu <code>clean_copy</code>.",
       "title": "Nastavení Snímku",
       "table": {
         "snapshots": "Snímky",
         "camera": "Kamera"
       },
-      "cleanCopyWarning": "Některé kamery mají povolené snímky, ale volba <code>clean_copy</code> je zakázaná. Pro možnost odesílání snímků z těchto kamer do služby Frigate+ je nutné tuto volbu povolit v konfiguraci snímků."
+      "cleanCopyWarning": "Některé kamery mají povolené snímky, ale volba <code>clean_copy</code> je zakázaná. Pro možnost odesílání snímků z těchto kamer do služby MindZen VMS+ je nutné tuto volbu povolit v konfiguraci snímků."
     },
     "apiKey": {
-      "notValidated": "API klíč Frigate+ nebyl rozpoznán nebo nebyl ověřen",
-      "plusLink": "Přečtěte si více o Frigate+",
-      "validated": "API klíč Frigate+ byl rozpoznán a ověřen",
-      "desc": "API klíč Frigate+ umožňuje integraci se službou Frigate+.",
-      "title": "Frigate+ API Klíč"
+      "notValidated": "API klíč MindZen VMS+ nebyl rozpoznán nebo nebyl ověřen",
+      "plusLink": "Přečtěte si více o MindZen VMS+",
+      "validated": "API klíč MindZen VMS+ byl rozpoznán a ověřen",
+      "desc": "API klíč MindZen VMS+ umožňuje integraci se službou MindZen VMS+.",
+      "title": "MindZen VMS+ API Klíč"
     },
-    "unsavedChanges": "Neuložené změny nastavení Frigate+",
-    "title": "Nastavení Frigate+",
-    "restart_required": "Vyžadován restart (model Frigate+ změněn)"
+    "unsavedChanges": "Neuložené změny nastavení MindZen VMS+",
+    "title": "Nastavení MindZen VMS+",
+    "restart_required": "Vyžadován restart (model MindZen VMS+ změněn)"
   },
   "masksAndZones": {
     "zones": {
@@ -102,7 +102,7 @@
       },
       "add": "Přidat Zónu",
       "edit": "Upravit Zónu",
-      "documentTitle": "Upravit Zónu - Frigate",
+      "documentTitle": "Upravit Zónu - MindZen VMS",
       "clickDrawPolygon": "Klikněte pro kreslení polygonu na obrázku.",
       "point_one": "{{count}} bod",
       "point_few": "{{count}} body",
@@ -116,7 +116,7 @@
         "title": "Maska detekce pohybu pokrývá {{polygonArea}}% záběru kamery. Příliš velké masky detekce pohybu nejsou doporučovány.",
         "tips": "Masky detekce pohybu nebrání detekci objektů. Místo toho byste měli použít požadovanou zónu."
       },
-      "documentTitle": "Editovat Masku Detekce pohybu - Frigate",
+      "documentTitle": "Editovat Masku Detekce pohybu - MindZen VMS",
       "desc": {
         "title": "Masky detekce pohybu slouží k zabránění nežádoucím typům pohybu ve spuštění detekce. Příliš rozsáhlé maskování však může ztížit sledování objektů.",
         "documentation": "Dokumentace"
@@ -199,7 +199,7 @@
     },
     "objectMasks": {
       "label": "Masky Objektu",
-      "documentTitle": "Upravit Masku Objektu - Frigate",
+      "documentTitle": "Upravit Masku Objektu - MindZen VMS",
       "desc": {
         "documentation": "Dokumentace",
         "title": "Masky filtrování objektů slouží k odfiltrování falešných detekcí daného typu objektu na základě jeho umístění."
@@ -234,7 +234,7 @@
     "debug": "Ladění",
     "users": "Uživatelé",
     "notifications": "Notifikace",
-    "frigateplus": "Frigate+",
+    "frigateplus": "MindZen VMS+",
     "enrichments": "Obohacení",
     "triggers": "Spouštěče",
     "cameraManagement": "Správa",
@@ -320,7 +320,7 @@
       "tips": "<p><strong>Boxy oblastí zájmu</strong></p><br><p>Jasně zelené boxy budou překryty na oblastech zájmu ve snímku, které jsou odesílány detektoru objektů.</p>"
     },
     "title": "Ladění",
-    "detectorDesc": "Frigate používá vaše detektory {{detectors}} k detekci objektů ve streamu vašich kamer.",
+    "detectorDesc": "MindZen VMS používá vaše detektory {{detectors}} k detekci objektů ve streamu vašich kamer.",
     "objectList": "Seznam objektů",
     "boundingBoxes": {
       "title": "Ohraničující rámečky",
@@ -371,10 +371,10 @@
   "notification": {
     "notificationSettings": {
       "title": "Nastavení notifikací",
-      "desc": "Frigate může nativně odesílat push notifikace do vašeho zařízení, pokud běží v prohlížeči nebo je nainstalován jako PWA (progresivní webová aplikace)."
+      "desc": "MindZen VMS může nativně odesílat push notifikace do vašeho zařízení, pokud běží v prohlížeči nebo je nainstalován jako PWA (progresivní webová aplikace)."
     },
     "notificationUnavailable": {
-      "desc": "Webové push notifikace vyžadují zabezpečený kontext (<code>https://…</code>). Jedná se o omezení prohlížeče. Pro použití notifikací přistupujte k Frigate přes zabezpečené připojení."
+      "desc": "Webové push notifikace vyžadují zabezpečený kontext (<code>https://…</code>). Jedná se o omezení prohlížeče. Pro použití notifikací přistupujte k MindZen VMS přes zabezpečené připojení."
     },
     "cameras": {
       "title": "Kamery",
@@ -413,7 +413,7 @@
         "registerFailed": "Nepodařilo se uložit registraci notifikací."
       },
       "success": {
-        "registered": "Notifikace byly úspěšně zaregistrovány. Pro odesílání notifikací (včetně testovací) je nutné Frigate restartovat.",
+        "registered": "Notifikace byly úspěšně zaregistrovány. Pro odesílání notifikací (včetně testovací) je nutné MindZen VMS restartovat.",
         "settingSaved": "Nastavení notifikací bylo uloženo."
       }
     },
@@ -457,7 +457,7 @@
       },
       "createUser": {
         "title": "Vytvořit nového uživatele",
-        "desc": "Přidejte nový uživatelský účet a zadejte roli pro určení přístupu k jednotlivým částem uživatelského rozhraní Frigate.",
+        "desc": "Přidejte nový uživatelský účet a zadejte roli pro určení přístupu k jednotlivým částem uživatelského rozhraní MindZen VMS.",
         "usernameOnlyInclude": "Uživatelské jméno smí obsahovat pouze písmena, čísla, . nebo _",
         "confirmPassword": "Potvrďte prosím heslo"
       },
@@ -512,7 +512,7 @@
       }
     },
     "management": {
-      "desc": "Spravujte uživatelské účty této instance Frigate.",
+      "desc": "Spravujte uživatelské účty této instance MindZen VMS.",
       "title": "Správa uživatelů"
     },
     "addUser": "Přidat uživatele",
@@ -530,7 +530,7 @@
     "title": "Ladění detekce pohybu",
     "desc": {
       "documentation": "Přečtěte si příručku Ladění detekce pohybu",
-      "title": "Frigate používá detekci pohybu jako první kontrolu k ověření, zda se ve snímku děje něco, co stojí za další analýzu pomocí detekce objektů."
+      "title": "MindZen VMS používá detekci pohybu jako první kontrolu k ověření, zda se ve snímku děje něco, co stojí za další analýzu pomocí detekce objektů."
     },
     "Threshold": {
       "title": "Práh",
@@ -545,7 +545,7 @@
     "title": "Nastavení obohacení",
     "faceRecognition": {
       "title": "Rozpoznání obličeje",
-      "desc": "Rozpoznávání obličeje umožňuje přiřadit lidem jména a po rozpoznání jejich obličeje. Frigate přiřadí jméno osoby jako podštítek. Tyto informace jsou zahrnuty v uživatelském rozhraní, filtrech a také v oznámeních.",
+      "desc": "Rozpoznávání obličeje umožňuje přiřadit lidem jména a po rozpoznání jejich obličeje. MindZen VMS přiřadí jméno osoby jako podštítek. Tyto informace jsou zahrnuty v uživatelském rozhraní, filtrech a také v oznámeních.",
       "modelSize": {
         "label": "Velikost Modelu",
         "desc": "Velikost modelu použitého pro rozpoznání obličeje.",
@@ -571,7 +571,7 @@
         "error": "Chyba spuštění přeindexování: {{errorMessage}}"
       },
       "title": "Sémantické vyhledávání",
-      "desc": "Sémantické vyhledávání ve Frigate umožňuje najít sledované objekty v rámci vašich zkontrolovaných položek pomocí samotného obrázku, uživatelem definovaného textového popisu nebo automaticky generovaného popisu.",
+      "desc": "Sémantické vyhledávání ve MindZen VMS umožňuje najít sledované objekty v rámci vašich zkontrolovaných položek pomocí samotného obrázku, uživatelem definovaného textového popisu nebo automaticky generovaného popisu.",
       "modelSize": {
         "label": "Velikost modelu",
         "desc": "Velikost modelu použitého pro vkládání sémantického vyhledávání.",
@@ -592,11 +592,11 @@
     "unsavedChanges": "Neuložené změny nastavení Obohacení",
     "licensePlateRecognition": {
       "title": "Rozpoznání SPZ",
-      "desc": "Frigate dokáže rozpoznávat SPZ vozidel a automaticky přidávat detekované znaky do pole recognized_license_plate nebo název známé SPZ jako sub_label k objektům typu auto. Běžným případem použití může být čtení SPZ aut vjíždějících na příjezdovou cestu nebo aut projíždějících po ulici."
+      "desc": "MindZen VMS dokáže rozpoznávat SPZ vozidel a automaticky přidávat detekované znaky do pole recognized_license_plate nebo název známé SPZ jako sub_label k objektům typu auto. Běžným případem použití může být čtení SPZ aut vjíždějících na příjezdovou cestu nebo aut projíždějících po ulici."
     },
     "restart_required": "Nutný restart (nastavení Obohacení změněno)",
     "toast": {
-      "success": "Nastavení Obohacení uloženo. Restartujte Frigate aby se změny aplikovaly.",
+      "success": "Nastavení Obohacení uloženo. Restartujte MindZen VMS aby se změny aplikovaly.",
       "error": "Chyba ukládání změn konfigurace: {{errorMessage}}"
     }
   },
@@ -667,7 +667,7 @@
         },
         "actions": {
           "title": "Akce",
-          "desc": "Ve výchozím nastavení Frigate odesílá MQTT zprávu pro všechny spouštěče. Podřazené popisky přidávají název spouštěče k popisku objektu. Atributy jsou prohledávatelná metadata uložená samostatně v metadatech sledovaného objektu.",
+          "desc": "Ve výchozím nastavení MindZen VMS odesílá MQTT zprávu pro všechny spouštěče. Podřazené popisky přidávají název spouštěče k popisku objektu. Atributy jsou prohledávatelná metadata uložená samostatně v metadatech sledovaného objektu.",
           "error": {
             "min": "Musí být vybrána alespoň jedna akce."
           }
@@ -753,7 +753,7 @@
     },
     "management": {
       "title": "Správa role diváka",
-      "desc": "Spravujte vlastní role diváků a jejich oprávnění k přístupu ke kamerám pro tuto instanci Frigate."
+      "desc": "Spravujte vlastní role diváků a jejich oprávnění k přístupu ke kamerám pro tuto instanci MindZen VMS."
     }
   },
   "cameraWizard": {
@@ -783,7 +783,7 @@
   "cameraReview": {
     "reviewClassification": {
       "toast": {
-        "success": "Konfigurace Klasifikací Revizí byla uložena. Restartujte Frigate pro aplikování změn."
+        "success": "Konfigurace Klasifikací Revizí byla uložena. Restartujte MindZen VMS pro aplikování změn."
       }
     }
   }

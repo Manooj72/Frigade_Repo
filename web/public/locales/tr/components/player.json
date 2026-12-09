@@ -26,10 +26,10 @@
   "noPreviewFound": "Önizleme Bulunamadı",
   "toast": {
     "success": {
-      "submittedFrigatePlus": "Kare başarıyla Frigate+'ya gönderildi"
+      "submittedFrigatePlus": "Kare başarıyla MindZen VMS+'ya gönderildi"
     },
     "error": {
-      "submitFrigatePlusFailed": "Kare Frigate+'ya gönderilemedi",
+      "submitFrigatePlusFailed": "Kare MindZen VMS+'ya gönderilemedi",
       "playRecordingsFailed": "Kayıtlar oynatılamadı (hata {{code}}): {{message}}"
     }
   },
@@ -37,7 +37,7 @@
   "noPreviewFoundFor": "{{cameraName}} için Önizleme Bulunamadı",
   "livePlayerRequiredIOSVersion": "Bu canlı yayın türü için iOS 17.1 veya daha yeni sürüm gereklidir.",
   "submitFrigatePlus": {
-    "title": "Bu kare Frigate+'ya gönderilsin mi?",
+    "title": "Bu kare MindZen VMS+'ya gönderilsin mi?",
     "submit": "Gönder",
     "previewError": "Anlık fotoğraf önizlemesi yüklenemedi. Kayıt şu an mevcut olmayabilir."
   },

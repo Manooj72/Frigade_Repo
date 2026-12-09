@@ -1,14 +1,14 @@
 {
   "documentTitle": {
-    "storage": "Lagringsstatistik - Frigate",
-    "general": "Allmän statistik - Frigate",
-    "cameras": "Kamerastatistik - Frigate",
+    "storage": "Lagringsstatistik - MindZen VMS",
+    "general": "Allmän statistik - MindZen VMS",
+    "cameras": "Kamerastatistik - MindZen VMS",
     "logs": {
-      "frigate": "Frigate-loggar - Frigate",
-      "go2rtc": "go2rtc-loggar - Frigate",
-      "nginx": "Nginx-loggar - Frigate"
+      "frigate": "MindZen VMS-loggar - MindZen VMS",
+      "go2rtc": "go2rtc-loggar - MindZen VMS",
+      "nginx": "Nginx-loggar - MindZen VMS"
     },
-    "enrichments": "Berikningsstatistik - Frigate"
+    "enrichments": "Berikningsstatistik - MindZen VMS"
   },
   "logs": {
     "copy": {
@@ -98,7 +98,7 @@
       "bandwidth": "Bandbredd",
       "unused": {
         "title": "Oanvänt",
-        "tips": "Det här värdet kanske inte korrekt motsvarar det lediga utrymme som är tillgängligt för Frigate om hårddisken även innehåller andra filer än Frigates inspelningar. Frigate spårar inte lagringsanvändning utanför sina egna inspelningar."
+        "tips": "Det här värdet kanske inte korrekt motsvarar det lediga utrymme som är tillgängligt för MindZen VMS om hårddisken även innehåller andra filer än MindZen VMSs inspelningar. MindZen VMS spårar inte lagringsanvändning utanför sina egna inspelningar."
       },
       "title": "Kameralagring",
       "camera": "Kamera",
@@ -108,7 +108,7 @@
     "overview": "Översikt",
     "recordings": {
       "title": "Inspelningar",
-      "tips": "Detta värde representerar den totala lagringsmängden som används av inspelningarna i Frigates databas. Frigate spårar inte lagringsanvändningen för alla filer på din disk.",
+      "tips": "Detta värde representerar den totala lagringsmängden som används av inspelningarna i MindZen VMSs databas. MindZen VMS spårar inte lagringsanvändningen för alla filer på din disk.",
       "earliestRecording": "Tidigast tillgängliga inspelning:"
     },
     "shm": {

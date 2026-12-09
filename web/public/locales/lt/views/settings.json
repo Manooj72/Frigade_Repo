@@ -1,18 +1,18 @@
 {
   "documentTitle": {
-    "default": "Nustatymai - Frigate",
-    "authentication": "Autentifikavimo Nustatymai - Frigate",
-    "object": "Debug - Frigate",
-    "general": "Išvaizdos Parametrai - Frigate",
-    "frigatePlus": "Frigate+ Nustatymai - Frigate",
-    "notifications": "Pranešimų Nustatymai - Frigate",
-    "motionTuner": "Judesio Derinimas - Frigate",
-    "enrichments": "Patobulinimų Nustatymai - Frigate",
-    "masksAndZones": "Maskavimo ir Zonų redaktorius - Frigate",
-    "cameraManagement": "Valdyti Kameras - Frigate",
-    "cameraReview": "Kameros Peržiūros Nustatymai - Frigate",
-    "globalConfig": "Visuotiniai Parametrai — Frigate",
-    "cameraConfig": "Kameros Parametrai — Frigate"
+    "default": "Nustatymai - MindZen VMS",
+    "authentication": "Autentifikavimo Nustatymai - MindZen VMS",
+    "object": "Debug - MindZen VMS",
+    "general": "Išvaizdos Parametrai - MindZen VMS",
+    "frigatePlus": "MindZen VMS+ Nustatymai - MindZen VMS",
+    "notifications": "Pranešimų Nustatymai - MindZen VMS",
+    "motionTuner": "Judesio Derinimas - MindZen VMS",
+    "enrichments": "Patobulinimų Nustatymai - MindZen VMS",
+    "masksAndZones": "Maskavimo ir Zonų redaktorius - MindZen VMS",
+    "cameraManagement": "Valdyti Kameras - MindZen VMS",
+    "cameraReview": "Kameros Peržiūros Nustatymai - MindZen VMS",
+    "globalConfig": "Visuotiniai Parametrai — MindZen VMS",
+    "cameraConfig": "Kameros Parametrai — MindZen VMS"
   },
   "menu": {
     "ui": "UI",
@@ -23,7 +23,7 @@
     "debug": "Debug",
     "users": "Vartotojai",
     "notifications": "Pranešimai",
-    "frigateplus": "Frigate+",
+    "frigateplus": "MindZen VMS+",
     "triggers": "Trigeriai",
     "roles": "Rolės",
     "cameraManagement": "Valdymas",
@@ -109,7 +109,7 @@
     },
     "semanticSearch": {
       "title": "Semantic Paieška",
-      "desc": "Frigate Semantic Paieška leidžia jums atrasti sekamus objektus tarp peržiūrų, naudojant arba pačius paveiksliuks, vartotojo pateiktus tekstinius aprašymus arba automatiškai sugeneruotas reikšmes.",
+      "desc": "MindZen VMS Semantic Paieška leidžia jums atrasti sekamus objektus tarp peržiūrų, naudojant arba pačius paveiksliuks, vartotojo pateiktus tekstinius aprašymus arba automatiškai sugeneruotas reikšmes.",
       "reindexNow": {
         "label": "Perindeksuoti Dabar",
         "desc": "Perindeksavimas sugeneruos įterpinius visiems sekamiems objektams. Šis procesas veiks fone ir priklausomai nuo jūsų turimo sekamų objektų kiekio gali maksimaliai apkrauti jūsų CPU bei užtrukti nemažai laiko.",
@@ -135,7 +135,7 @@
     },
     "faceRecognition": {
       "title": "Veidų Atpažinimas",
-      "desc": "Veidų atpažinimas leidžia priskirti vardus žmonėms ir kai jų veidai atpažįstami Frigate priskirs žmogaus vardą kaip sub etiketę. Ši informacija prieinama vartotojo sąsajoje, filtruose, taip ir pranešimuose.",
+      "desc": "Veidų atpažinimas leidžia priskirti vardus žmonėms ir kai jų veidai atpažįstami MindZen VMS priskirs žmogaus vardą kaip sub etiketę. Ši informacija prieinama vartotojo sąsajoje, filtruose, taip ir pranešimuose.",
       "modelSize": {
         "label": "Modelio Dydis",
         "desc": "Modelio dydis naudojamas veidų atpažinimui.",
@@ -151,11 +151,11 @@
     },
     "licensePlateRecognition": {
       "title": "Registracijos Numerių Atpažinimas",
-      "desc": "Frigate gali atpažinti automobilių registracijos numerius ir automatiškai pridėti aptikitus simbolius į \"recognized_license_plate\" laukelį arba žinoma pavadinima kaip sub_etiketę \"mašina\" tipo objektams. Dažnas panaudojimas būtų nuskaityti numerius mašinų įvažiuojančių į įvažiavimą arba mašinų pravažiuojančių gatve."
+      "desc": "MindZen VMS gali atpažinti automobilių registracijos numerius ir automatiškai pridėti aptikitus simbolius į \"recognized_license_plate\" laukelį arba žinoma pavadinima kaip sub_etiketę \"mašina\" tipo objektams. Dažnas panaudojimas būtų nuskaityti numerius mašinų įvažiuojančių į įvažiavimą arba mašinų pravažiuojančių gatve."
     },
     "restart_required": "Privaloma perkrauti (Patobulinimų nustatymai pakeisti)",
     "toast": {
-      "success": "Patobulinimų nustaty buvo pakeisti. Kad pkyčiai būtų pritaikyti perkraukite Frigate.",
+      "success": "Patobulinimų nustaty buvo pakeisti. Kad pkyčiai būtų pritaikyti perkraukite MindZen VMS.",
       "error": "Nepavyko išsaugoti konfiguracijos pakeitimų: {{errorMessage}}"
     }
   },
@@ -165,7 +165,7 @@
       "point_few": "{{count}} taškai",
       "point_other": "{{count}} taškų",
       "label": "Zonos",
-      "documentTitle": "Redaguoti Zonas - Frigate",
+      "documentTitle": "Redaguoti Zonas - MindZen VMS",
       "desc": {
         "title": "Zonos leidžia apibrėžti specifinį kadro plotą tam, kad galėtumėte įvardinti ar objektas yra tam tikrame plote.",
         "documentation": "Dokumentacija"
@@ -229,7 +229,7 @@
         "title": "Judesio maskuoti dengia {{polygonArea}}% kameros ploto. Didelės judesio maskuotės nerekomenduojamos."
       },
       "label": "Judesio Maskuotė",
-      "documentTitle": "Redaguoti Judesio Maskuotę - Frigate",
+      "documentTitle": "Redaguoti Judesio Maskuotę - MindZen VMS",
       "add": "Nauja Judesio Maskuotė",
       "edit": "Redaguoti Judesio Maskuotę",
       "clickDrawPolygon": "Spragtelti kad piešti poligoną ant atvaizdo.",
@@ -245,7 +245,7 @@
       "point_few": "{{count}} taškai",
       "point_other": "{{count}} taškų",
       "label": "Objekto Maskuotė",
-      "documentTitle": "Redaguoti Objekto Maskuotę - Frigate",
+      "documentTitle": "Redaguoti Objekto Maskuotę - MindZen VMS",
       "desc": {
         "title": "Objektų filtravimo maskuotės naudojamos išfiltruoti klaidingus teigiamus rezultatus pagal vietą parinktam objekto tipui.",
         "documentation": "Dokumentacija"
@@ -335,7 +335,7 @@
     "title": "Judesių Aptikimų Derinimas",
     "unsavedChanges": "Neišsaugoti Judesių Derinimo pokyčiai ({{camera}})",
     "desc": {
-      "title": "Frigate naudoja judesių aptikimą kaip pirmos eilės patikrinimą įvertinti ar yra kadre kažkas, kam verta būtų atlikti objektų atpažinimą.",
+      "title": "MindZen VMS naudoja judesių aptikimą kaip pirmos eilės patikrinimą įvertinti ar yra kadre kažkas, kam verta būtų atlikti objektų atpažinimą.",
       "documentation": "Skaityti Judesių Derinimo Gidą"
     },
     "Threshold": {
@@ -355,7 +355,7 @@
     }
   },
   "debug": {
-    "detectorDesc": "Frigate naudoja jūsų detektorius ({{detectors}}) objektų aptikimui jūsų kameros transliacijoje.",
+    "detectorDesc": "MindZen VMS naudoja jūsų detektorius ({{detectors}}) objektų aptikimui jūsų kameros transliacijoje.",
     "audio": {
       "noAudioDetections": "Nėra Garso aptikimų",
       "title": "Garsas",
@@ -455,7 +455,7 @@
       },
       "createUser": {
         "title": "Sukurti Naują Vartotoją",
-        "desc": "Pridėti naują vartotojo paskyrą ir nurodyti prieigos roles prie Frigate funkcijų.",
+        "desc": "Pridėti naują vartotojo paskyrą ir nurodyti prieigos roles prie MindZen VMS funkcijų.",
         "usernameOnlyInclude": "Vartotojo vardas gali būti sudarytas iš raidžių, skaičių, . arba _",
         "confirmPassword": "Prašome patvirtinti slaptažodį"
       },
@@ -483,7 +483,7 @@
     "title": "Vartotojai",
     "management": {
       "title": "Vartotojų Valdymas",
-      "desc": "Valdyti šios Frigate aplinkos vartotojų paskyras."
+      "desc": "Valdyti šios MindZen VMS aplinkos vartotojų paskyras."
     },
     "addUser": "Pridėti Vartotoją",
     "updatePassword": "Atkurti Slaptažodį",
@@ -561,7 +561,7 @@
         },
         "actions": {
           "title": "Veiksmai",
-          "desc": "Pagal nutylėjimą, Frigate sukuria MQTT žinutę visiem trigeriams. Subetiketės prideda trigerio pavadinimą prie objekto etiketės. Atributai, tai paieškai pasiekiami metaduomenys saugomi atskirai sekamų objektų metaduomenyse.",
+          "desc": "Pagal nutylėjimą, MindZen VMS sukuria MQTT žinutę visiem trigeriams. Subetiketės prideda trigerio pavadinimą prie objekto etiketės. Atributai, tai paieškai pasiekiami metaduomenys saugomi atskirai sekamų objektų metaduomenyse.",
           "error": {
             "min": "Bent vienas veiksmas privalo būti parinktas."
           }
@@ -612,10 +612,10 @@
     "title": "Pranešimai",
     "notificationSettings": {
       "title": "Pranešimų Nustatymai",
-      "desc": "Frigate praneįimai sukurti veikti su push pranešimais į įrenginį kai naršoma per naršyklę arba įdiegta kaip PWA."
+      "desc": "MindZen VMS praneįimai sukurti veikti su push pranešimais į įrenginį kai naršoma per naršyklę arba įdiegta kaip PWA."
     },
     "notificationUnavailable": {
-      "desc": "Web push pranešimai reikalauja saugios aplinkos (<code>https://...</code>). Tai yra naršyklės apribojimai. Atsidarykit Frigate saugiu kanalu kad galėtumėte naudotis pranešimais."
+      "desc": "Web push pranešimai reikalauja saugios aplinkos (<code>https://...</code>). Tai yra naršyklės apribojimai. Atsidarykit MindZen VMS saugiu kanalu kad galėtumėte naudotis pranešimais."
     },
     "globalSettings": {
       "title": "Visuotiniai Nustatymai",
@@ -652,7 +652,7 @@
     "cancelSuspension": "Atšaukti Sustabdymą",
     "toast": {
       "success": {
-        "registered": "Sėkmingai užregistruota pranešimams. Frigate perkrovimas yra būtinas, kad nors kokie pranešimai būtų išsiųsti (net ir bandomieji).",
+        "registered": "Sėkmingai užregistruota pranešimams. MindZen VMS perkrovimas yra būtinas, kad nors kokie pranešimai būtų išsiųsti (net ir bandomieji).",
         "settingSaved": "Pranešimų nustatymai buvo išsaugoti."
       },
       "error": {
@@ -661,17 +661,17 @@
     }
   },
   "frigatePlus": {
-    "title": "Frigate+ Nustatymai",
+    "title": "MindZen VMS+ Nustatymai",
     "apiKey": {
-      "title": "Frigate+ API raktas",
-      "validated": "Frigate+ API raktas aptiktas ir patvirtintas",
-      "notValidated": "Frigate+ API raktas neaptiktas ir nepatvirtintas",
-      "desc": "Frigate+ API raktas įgalina integraciją su Frigate+ paslauga.",
-      "plusLink": "Skaityti daugiau apie Frigate+"
+      "title": "MindZen VMS+ API raktas",
+      "validated": "MindZen VMS+ API raktas aptiktas ir patvirtintas",
+      "notValidated": "MindZen VMS+ API raktas neaptiktas ir nepatvirtintas",
+      "desc": "MindZen VMS+ API raktas įgalina integraciją su MindZen VMS+ paslauga.",
+      "plusLink": "Skaityti daugiau apie MindZen VMS+"
     },
     "snapshotConfig": {
       "title": "Momentinių kadrų Konfiguravimas",
-      "desc": "Pateikti į Frigate+ reikalauja abiejų, momentinių kadrų ir <code>švarios_kopijos</code>momentinių kadrų įjungimo jūsų konfiguracijoje.",
+      "desc": "Pateikti į MindZen VMS+ reikalauja abiejų, momentinių kadrų ir <code>švarios_kopijos</code>momentinių kadrų įjungimo jūsų konfiguracijoje.",
       "cleanCopyWarning": "Kai kurios kameros turi momentinius kadrus išjungtus",
       "table": {
         "camera": "Kamera",
@@ -693,12 +693,12 @@
       "error": "Nepavyko užkrauti modelio informacijos",
       "availableModels": "Pireinami Modeliai",
       "loadingAvailableModels": "Kraunami prieinami modeliai…",
-      "modelSelect": "Jūsų prieinami modeliai iš Frigate+ gali būti pasirinkti čia. Pastaba, pasirinkiti galite modelius tik tuos kurie suderinami su esamu detektoriumi."
+      "modelSelect": "Jūsų prieinami modeliai iš MindZen VMS+ gali būti pasirinkti čia. Pastaba, pasirinkiti galite modelius tik tuos kurie suderinami su esamu detektoriumi."
     },
-    "unsavedChanges": "Neišsaugoti Frigate+ nustatymų pokyčiai",
-    "restart_required": "Perkrovimas privalomas (Frigate+ modeliai pakeisti)",
+    "unsavedChanges": "Neišsaugoti MindZen VMS+ nustatymų pokyčiai",
+    "restart_required": "Perkrovimas privalomas (MindZen VMS+ modeliai pakeisti)",
     "toast": {
-      "success": "Frigate+ nustatymai buvo išsaugoti. Perkraukite Frigate kad pritaikytumėte pokyčius.",
+      "success": "MindZen VMS+ nustatymai buvo išsaugoti. Perkraukite MindZen VMS kad pritaikytumėte pokyčius.",
       "error": "Nepavyko išsaugoti konfiguraijos pokyčių: {{errorMessage}}"
     }
   },
@@ -761,12 +761,12 @@
     },
     "management": {
       "title": "Žiūrovo Rolės Valdymas",
-      "desc": "Valdyti šios Frigate aplinkos specializuotas žiūrovo roles ir kamerų prieigos leidimus."
+      "desc": "Valdyti šios MindZen VMS aplinkos specializuotas žiūrovo roles ir kamerų prieigos leidimus."
     }
   },
   "cameraWizard": {
     "title": "Pridėti Kamerą",
-    "description": "Sekite žemiau nurodytus žingsnius norėdami pridėti naują kamerą prie savo Frigate.",
+    "description": "Sekite žemiau nurodytus žingsnius norėdami pridėti naują kamerą prie savo MindZen VMS.",
     "steps": {
       "nameAndConnection": "Pavadinimas ir Jungtis",
       "streamConfiguration": "Transliacijos Nustatymai",

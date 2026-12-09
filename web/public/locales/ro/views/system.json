@@ -1,16 +1,16 @@
 {
   "documentTitle": {
-    "storage": "Statistici Stocare - Frigate",
-    "cameras": "Statistici Camere - Frigate",
-    "general": "Statistici Generale - Frigate",
+    "storage": "Statistici Stocare - MindZen VMS",
+    "cameras": "Statistici Camere - MindZen VMS",
+    "general": "Statistici Generale - MindZen VMS",
     "logs": {
-      "go2rtc": "Jurnale Go2RTC - Frigate",
-      "nginx": "Jurnale Nginx - Frigate",
-      "frigate": "Jurnale Frigate - Frigate",
-      "websocket": "Jurnale de mesaje - Frigate"
+      "go2rtc": "Jurnale Go2RTC - MindZen VMS",
+      "nginx": "Jurnale Nginx - MindZen VMS",
+      "frigate": "Jurnale MindZen VMS - MindZen VMS",
+      "websocket": "Jurnale de mesaje - MindZen VMS"
     },
-    "enrichments": "Statistici Procesări Avansate - Frigate",
-    "health": "Stare sistem - Frigate"
+    "enrichments": "Statistici Procesări Avansate - MindZen VMS",
+    "health": "Stare sistem - MindZen VMS"
   },
   "general": {
     "hardwareInfo": {
@@ -75,7 +75,7 @@
     "recordings": {
       "title": "Înregistrări",
       "earliestRecording": "Cea mai veche înregistrare disponibilă:",
-      "tips": "Această valoare reprezintă stocarea totală folosită de înregistrări în baza de date Frigate. Frigate nu monitorizează utilizarea stocării pentru toate fișierele de pe disc."
+      "tips": "Această valoare reprezintă stocarea totală folosită de înregistrări în baza de date MindZen VMS. MindZen VMS nu monitorizează utilizarea stocării pentru toate fișierele de pe disc."
     },
     "title": "Stocare",
     "cameraStorage": {
@@ -86,7 +86,7 @@
       "percentageOfTotalUsed": "Procent din total",
       "unused": {
         "title": "Neutilizat",
-        "tips": "Este posibil ca această valoare să nu reprezinte cu precizie spațiul liber disponibil pentru Frigate dacă ai și alte fișiere pe disc în afara înregistrărilor Frigate. Frigate nu urmărește utilizarea stocării în afara propriilor înregistrări."
+        "tips": "Este posibil ca această valoare să nu reprezinte cu precizie spațiul liber disponibil pentru MindZen VMS dacă ai și alte fișiere pe disc în afara înregistrărilor MindZen VMS. MindZen VMS nu urmărește utilizarea stocării în afara propriilor înregistrări."
       },
       "bandwidth": "Lățime de bandă",
       "subStream": {
@@ -280,7 +280,7 @@
     "title": "Stare sistem",
     "notices": {
       "title": "Notificări",
-      "empty": "Instalația ta Frigate este în stare bună",
+      "empty": "Instalația ta MindZen VMS este în stare bună",
       "openSettings": "Deschide setările",
       "openLink": "Deschide linkul",
       "noMatches": "Nicio notificare nu se potrivește cu filtrul",
@@ -300,7 +300,7 @@
         "shm_too_low": "Alocarea /dev/shm ({{total}} MB) ar trebui mărită la cel puțin {{min}} MB",
         "failed_login_one": "Încercare eșuată de autentificare pentru {{user}}",
         "failed_login_other": "Încercări eșuate de autentificare pentru {{user}}",
-        "update_available": "Frigate {{version}} este disponibil",
+        "update_available": "MindZen VMS {{version}} este disponibil",
         "ffmpeg_high_cpu": "Utilizarea CPU FFmpeg este ridicată (medie {{cpu}}%)",
         "detect_high_cpu": "Utilizarea CPU pentru detecție este ridicată (medie {{cpu}}%)"
       },
@@ -339,7 +339,7 @@
       "nothingConfigured": "Nimic configurat",
       "allCameras": "Toate camerele",
       "probeUnavailable": "Detecția hardware este indisponibilă",
-      "justStarted": "Frigate tocmai a pornit",
+      "justStarted": "MindZen VMS tocmai a pornit",
       "deviceNotFound": "{{devices}} nu a fost găsit pe acest sistem",
       "detectorNotRunning": "Procesul detectorului nu rulează",
       "inferenceVerySlow": "Inferența este foarte lentă ({{speed}} ms)",

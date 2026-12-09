@@ -1,16 +1,16 @@
 {
   "documentTitle": {
     "logs": {
-      "frigate": "Frigate Günlükleri - Frigate",
-      "go2rtc": "Go2RTC Günlükleri - Frigate",
-      "nginx": "Nginx Günlükleri - Frigate",
-      "websocket": "Mesaj Günlükleri - Frigate"
+      "frigate": "MindZen VMS Günlükleri - MindZen VMS",
+      "go2rtc": "Go2RTC Günlükleri - MindZen VMS",
+      "nginx": "Nginx Günlükleri - MindZen VMS",
+      "websocket": "Mesaj Günlükleri - MindZen VMS"
     },
-    "general": "Genel İstatistikler - Frigate",
-    "storage": "Depolama İstatistikleri - Frigate",
-    "cameras": "Kamera İstatistikleri - Frigate",
-    "enrichments": "Zenginleştirme İstatistikleri - Frigate",
-    "health": "Sağlık - Frigate"
+    "general": "Genel İstatistikler - MindZen VMS",
+    "storage": "Depolama İstatistikleri - MindZen VMS",
+    "cameras": "Kamera İstatistikleri - MindZen VMS",
+    "enrichments": "Zenginleştirme İstatistikleri - MindZen VMS",
+    "health": "Sağlık - MindZen VMS"
   },
   "metrics": "Sistem metrikleri",
   "general": {
@@ -78,13 +78,13 @@
     "recordings": {
       "title": "Kayıtlar",
       "earliestRecording": "Mevcut en erken kayıt:",
-      "tips": "Bu değer Frigate veritabanındaki kayıtların kullandığı toplam depolama alanını ifade eder. Frigate, diskinizdeki tüm dosyaların alan kullanımını takip etmez."
+      "tips": "Bu değer MindZen VMS veritabanındaki kayıtların kullandığı toplam depolama alanını ifade eder. MindZen VMS, diskinizdeki tüm dosyaların alan kullanımını takip etmez."
     },
     "cameraStorage": {
       "title": "Kamera Depolaması",
       "camera": "Kamera",
       "unused": {
-        "tips": "Eğer sürücünüzde Frigate'in kayıtları dışında dosyalar varsa bu değer boş alanı doğru olarak göstermeyebilir. Frigate kendi kayıtları dışındaki depolama kullanımını takip etmez.",
+        "tips": "Eğer sürücünüzde MindZen VMS'in kayıtları dışında dosyalar varsa bu değer boş alanı doğru olarak göstermeyebilir. MindZen VMS kendi kayıtları dışındaki depolama kullanımını takip etmez.",
         "title": "Kullanılmayan"
       },
       "percentageOfTotalUsed": "Yüzde",
@@ -280,7 +280,7 @@
     "title": "Sağlık",
     "notices": {
       "title": "Bilgilendirmeler",
-      "empty": "Frigate kurulumunuz sağlıklı",
+      "empty": "MindZen VMS kurulumunuz sağlıklı",
       "openSettings": "Ayarları aç",
       "openLink": "Bağlantıyı aç",
       "noMatches": "Filtreye uygun bilgilendirme yok",
@@ -300,7 +300,7 @@
         "shm_too_low": "/dev/shm tahsisi ({{total}} MB) en az {{min}} MB olacak şekilde artırılmalı",
         "failed_login_one": "{{user}} kullanıcısı için başarısız oturum açma girişimi",
         "failed_login_other": "{{user}} kullanıcısı için başarısız oturum açma girişimleri",
-        "update_available": "Frigate {{version}} sürümü çıkmış",
+        "update_available": "MindZen VMS {{version}} sürümü çıkmış",
         "ffmpeg_high_cpu": "FFmpeg CPU kullanımı yüksek (ortalama %{{cpu}})",
         "detect_high_cpu": "Algılama CPU kullanımı yüksek (ortalama %{{cpu}})"
       },
@@ -339,7 +339,7 @@
       "nothingConfigured": "Hiçbir şey yapılandırılmamış",
       "allCameras": "Tüm kameralar",
       "probeUnavailable": "Donanım tespiti kullanılamıyor",
-      "justStarted": "Frigate başladı",
+      "justStarted": "MindZen VMS başladı",
       "deviceNotFound": "{{devices}} bu sistemde bulunamadı",
       "detectorNotRunning": "Algılayıcı işlemi çalışmıyor",
       "inferenceVerySlow": "Çıkarım çok yavaş ({{speed}} ms)",

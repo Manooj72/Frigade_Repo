@@ -25,9 +25,9 @@
     "aria": "Выбор событий",
     "noFoundForTimePeriod": "Для этого периода времени не найдено ни одного события."
   },
-  "documentTitle": "Обзор событий - Frigate",
+  "documentTitle": "Обзор событий - MindZen VMS",
   "recordings": {
-    "documentTitle": "Записи - Frigate"
+    "documentTitle": "Записи - MindZen VMS"
   },
   "calendarFilter": {
     "last24Hours": "Последние 24 часа"

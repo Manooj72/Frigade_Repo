@@ -1,0 +1,20 @@
+set_access:
+  fields:
+    person:
+      required: true
+      example: Kumar
+      selector:
+        text:
+    areas:
+      example: Kitchen
+      selector:
+        area:
+          multiple: true
+    cameras:
+      example: cpplus_cam1
+      selector:
+        entity:
+          multiple: true
+          filter:
+            integration: frigate
+            domain: camera

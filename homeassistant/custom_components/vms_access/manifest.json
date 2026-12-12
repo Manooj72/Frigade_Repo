@@ -1,0 +1,11 @@
+{
+  "domain": "vms_access",
+  "name": "VMS camera access",
+  "after_dependencies": ["frigate", "camera", "image"],
+  "codeowners": [],
+  "dependencies": ["http", "websocket_api"],
+  "documentation": "https://github.com/VictorSam24/hmasst-vms/blob/main/docs/per-user-camera-access.md",
+  "iot_class": "calculated",
+  "requirements": [],
+  "version": "0.1.0"
+}

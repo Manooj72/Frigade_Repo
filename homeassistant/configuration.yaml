@@ -1,0 +1,19 @@
+# Home Assistant config for a new machine, copied once by install.sh.
+# This repo is public: passwords go into Home Assistant's own UI or secrets.yaml, never into this file.
+
+# Loads default set of integrations. Do not remove.
+default_config:
+
+# Load frontend themes from the themes folder
+frontend:
+  themes: !include_dir_merge_named themes
+
+automation: !include automations.yaml
+script: !include scripts.yaml
+scene: !include scenes.yaml
+
+# VMS Videos page in the sidebar (the installer rewrites vms_panel.yaml on every run)
+panel_custom: !include vms_panel.yaml
+
+# Per-user camera access (hmasst-vms): who may see which camera
+vms_access:

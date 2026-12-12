@@ -1,0 +1,22 @@
+{
+  "services": {
+    "set_access": {
+      "name": "Set camera access",
+      "description": "Replace which areas and single cameras a person (not an admin) can see. Admin only.",
+      "fields": {
+        "person": {
+          "name": "Person",
+          "description": "Name as shown in Settings > People."
+        },
+        "areas": {
+          "name": "Areas",
+          "description": "Every camera in these areas, including ones added later."
+        },
+        "cameras": {
+          "name": "Single cameras",
+          "description": "Cameras given one by one."
+        }
+      }
+    }
+  }
+}

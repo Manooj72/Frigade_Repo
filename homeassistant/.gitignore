@@ -1,0 +1,9 @@
+# Data of a running Home Assistant: holds logins and history, never commit
+.storage/
+.cloud/
+secrets.yaml
+*.db
+*.db-*
+*.log*
+*.bak*
+__pycache__/

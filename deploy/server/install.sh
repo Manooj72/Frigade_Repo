@@ -52,6 +52,8 @@ ENV_FILE=$HERE/server.env
 NVR_PORT=${NVR_PORT:-554}
 NOTIFY_EMAIL=${NOTIFY_EMAIL:-}
 DETECTOR=${DETECTOR:-auto}
+HOME_ASSISTANT=${HOME_ASSISTANT:-no}   # server.env files from before this setting existed: Frigate only
+case "$HOME_ASSISTANT" in yes|no) ;; *) die "HOME_ASSISTANT in server.env must be yes or no" ;; esac
 
 log "Pre-checks"
 [ "$(uname -m)" = x86_64 ] || die "x86_64 required"
@@ -59,6 +61,9 @@ log "Pre-checks"
 . /etc/os-release
 case "$ID" in ubuntu|debian) ;; *) die "Ubuntu or Debian required (found $ID)";; esac
 echo "OS: $PRETTY_NAME   user: $APP_USER   repo: $REPO"
+[ -d /run/systemd/system ] || die "systemd is not running (in WSL: add [boot] and systemd=true to /etc/wsl.conf, then run wsl --shutdown in Windows)"
+# WSL: the NVIDIA tools come from the Windows driver and are not on sudo's PATH
+if [ -d /usr/lib/wsl/lib ]; then export PATH=$PATH:/usr/lib/wsl/lib; fi
 case "$DETECTOR" in
   auto) if nvidia-smi -L >/dev/null 2>&1; then DETECTOR=gpu; else DETECTOR=cpu; fi ;;
   gpu)  nvidia-smi -L >/dev/null 2>&1 || die "DETECTOR=gpu but nvidia-smi does not work - install the driver first: sudo ubuntu-drivers install && sudo reboot" ;;
@@ -249,6 +254,13 @@ if [ $ok = 1 ]; then echo "backend version: $(curl -fs -m 2 http://127.0.0.1:500
 else echo "backend not answering yet - watch: journalctl -u frigate -f"; fi
 for s in mosquitto frigate-nginx vms-go2rtc frigate; do printf '  %-14s %s\n' "$s" "$(systemctl is-active $s)"; done
 journalctl -u frigate --since "-15 min" --no-pager | grep -iE 'password|Traceback|ERROR' | tail -15 || true
+
+# ------------------------------------------------------------------ home assistant (optional)
+if [ "$HOME_ASSISTANT" = yes ]; then
+  # Frigate is already running here, so a Home Assistant problem must not fail the whole install
+  bash "$REPO/deploy/homeassistant/install.sh" \
+    || echo "WARNING: Home Assistant was not installed (see above). Try again: sudo bash deploy/homeassistant/install.sh"
+fi
 
 IP=$(hostname -I | awk '{print $1}')
 cat <<EOF

@@ -1,5 +1,7 @@
 # Fresh server install (native, no Docker)
 
+**Windows PC?** Use [deploy/windows](../windows/README.md): it sets up WSL2 and then runs this installer in it.
+
 Installs MindZen VMS (this Frigate fork) on a new Ubuntu/Debian x86_64 server **from scratch**: nothing is
 copied from the laptop. Everything is installed, built, downloaded or generated on the server; the only
 input is the NVR login in `server.env`, which never goes into Git.
@@ -38,6 +40,19 @@ sudo bash deploy/server/install.sh
 Open `http://<server-ip>:8971` and log in as `admin` with the password the installer prints from the log.
 Port 5000 is Frigate's internal port, which lets every request in as admin without a login, so it only
 listens on 127.0.0.1 (for local tools such as the door bridge). Never open 5000 to the network.
+
+## Home Assistant
+
+`HOME_ASSISTANT='yes'` in `server.env` (set in the example file) also installs Home Assistant: a Docker
+container on port 8123 with the official Frigate integration and the VMS Videos page from
+`deploy/homeassistant`. Its data is in `~/homeassistant/config`. A `server.env` without this line means no
+Home Assistant; add the line and run the installer again, or run only `sudo bash deploy/homeassistant/install.sh`.
+
+Open `http://<server-ip>:8123` right after the install and create the owner account: until then, anyone on
+the network can. Then, under Settings > Devices & services > Add integration:
+
+1. **MQTT**: broker `127.0.0.1`, port `1883`, user `frigate`, password from `sudo cat /config/.mqtt_password`
+2. **Frigate**: URL `http://127.0.0.1:5000`, user and password empty
 
 ## Update after a `git pull`
 

@@ -44,9 +44,10 @@ listens on 127.0.0.1 (for local tools such as the door bridge). Never open 5000 
 ## Home Assistant
 
 `HOME_ASSISTANT='yes'` in `server.env` (set in the example file) also installs Home Assistant: a Docker
-container on port 8123 with the official Frigate integration and the VMS Videos page from
-`deploy/homeassistant`. Its data is in `~/homeassistant/config`. A `server.env` without this line means no
-Home Assistant; add the line and run the installer again, or run only `sudo bash deploy/homeassistant/install.sh`.
+container on port 8123 with the official Frigate integration and the VMS Videos page. It comes from its own
+repo, [hmasst-vms](https://github.com/VictorSam24/hmasst-vms), which the installer clones to `~/hmasst-vms`.
+Its data is in `~/homeassistant/config`. A `server.env` without this line means no Home Assistant; add the
+line and run the installer again.
 
 Open `http://<server-ip>:8123` right after the install and create the owner account: until then, anyone on
 the network can. Then, under Settings > Devices & services > Add integration:

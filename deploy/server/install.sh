@@ -53,6 +53,7 @@ NVR_PORT=${NVR_PORT:-554}
 NOTIFY_EMAIL=${NOTIFY_EMAIL:-}
 DETECTOR=${DETECTOR:-auto}
 HOME_ASSISTANT=${HOME_ASSISTANT:-no}   # server.env files from before this setting existed: Frigate only
+HA_REPO=${HA_REPO:-https://github.com/VictorSam24/hmasst-vms.git}
 case "$HOME_ASSISTANT" in yes|no) ;; *) die "HOME_ASSISTANT in server.env must be yes or no" ;; esac
 
 log "Pre-checks"
@@ -258,8 +259,15 @@ journalctl -u frigate --since "-15 min" --no-pager | grep -iE 'password|Tracebac
 # ------------------------------------------------------------------ home assistant (optional)
 if [ "$HOME_ASSISTANT" = yes ]; then
   # Frigate is already running here, so a Home Assistant problem must not fail the whole install
-  bash "$REPO/deploy/homeassistant/install.sh" \
-    || echo "WARNING: Home Assistant was not installed (see above). Try again: sudo bash deploy/homeassistant/install.sh"
+  log "Home Assistant (from $HA_REPO)"
+  HA_DIR=$APP_HOME/hmasst-vms
+  if [ -d "$HA_DIR/.git" ]; then
+    as_user git -C "$HA_DIR" pull -q --ff-only || echo "WARNING: git pull failed in $HA_DIR - using the copy that is there"
+  else
+    as_user git clone -q "$HA_REPO" "$HA_DIR" || true
+  fi
+  bash "$HA_DIR/install.sh" \
+    || echo "WARNING: Home Assistant was not installed (see above). Try again: sudo bash $HA_DIR/install.sh"
 fi
 
 IP=$(hostname -I | awk '{print $1}')
